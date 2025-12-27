@@ -1,0 +1,8 @@
+/*
+  App-level styles (Tailwind is loaded globally in src/styles.css).
+  Keep this file light — it only scopes to the root component.
+*/
+
+:host {
+  display: block;
+}

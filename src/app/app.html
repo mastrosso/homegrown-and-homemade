@@ -1,0 +1,65 @@
+<div class="min-h-dvh bg-gradient-to-b from-emerald-50 via-white to-amber-50">
+  <!-- Top bar -->
+  <header class="sticky top-0 z-10 border-b border-white/70 bg-white/70 backdrop-blur">
+    <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
+      <a
+        routerLink="/"
+        class="flex items-center gap-3 rounded-2xl px-2 py-1 hover:bg-white/70"
+        aria-label="Homegrown and Homemade home"
+      >
+        <img
+          ngOptimizedImage
+          src="/images/avatar.jpeg"
+          alt="Homegrown and Homemade logo"
+          width="240"
+          height="160"
+          class="h-11 w-auto rounded-xl object-cover shadow-sm"
+          priority
+        />
+        <div class="hidden sm:block">
+          <p class="text-sm font-bold tracking-tight text-slate-900">Homegrown &amp; Homemade</p>
+          <p class="text-xs text-slate-600">LEARN • CREATE • INSPIRE</p>
+        </div>
+      </a>
+
+      <nav class="ml-auto flex items-center gap-2">
+        @for (link of navLinks; track link.path) {
+          <a
+            [routerLink]="link.path"
+            routerLinkActive="bg-emerald-100 text-emerald-900"
+            [routerLinkActiveOptions]="{ exact: link.path === '/' }"
+            class="rounded-full px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100/70"
+          >
+            {{ link.label }}
+          </a>
+        }
+
+        <div class="ml-1 hidden items-center gap-3 sm:flex">
+          <span class="h-6 w-px bg-slate-200" aria-hidden="true"></span>
+          <img
+            ngOptimizedImage
+            src="/images/avatar.jpeg"
+            alt="Channel avatar"
+            width="88"
+            height="88"
+            class="h-11 w-11 rounded-full border-2 border-white object-cover shadow"
+          />
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+    <router-outlet />
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-white/70 bg-white/60">
+    <div class="mx-auto max-w-6xl px-4 py-8">
+      <p class="text-sm text-slate-600">
+        © {{ year }} Homegrown &amp; Homemade — made with 🌱 + 🍳 + Angular.
+      </p>
+    </div>
+  </footer>
+</div>
