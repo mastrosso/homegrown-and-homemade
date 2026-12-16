@@ -1,0 +1,32 @@
+@keyframes neon-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.92; }
+}
+
+.neon-green-text {
+  color: #b6ff00; /* perceptually brightest neon green */
+
+  font-family: 'Courier New', Courier, monospace;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+
+  /* Kill cyan fringing */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+
+  /* NEON STACK */
+  text-shadow:
+    /* hot core */
+    0 0 2px rgba(255, 255, 255, 0.9),
+
+    /* primary green glow */
+    0 0 6px rgba(182, 255, 0, 1),
+    0 0 12px rgba(182, 255, 0, 0.95),
+
+    /* outer bloom */
+    0 0 24px rgba(182, 255, 0, 0.75),
+    0 0 48px rgba(182, 255, 0, 0.45);
+
+    animation: neon-pulse 2.5s ease-in-out infinite;
+}

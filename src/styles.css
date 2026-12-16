@@ -2,14 +2,14 @@
 
 @import "tailwindcss";
 
-html,
-body {
-  height: 100%;
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body {
+  background: #0b0b0b;
 }
 
 body {
-  margin: 0;
-  color: #0f172a; /* slate-900 */
-  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial,
-    "Apple Color Emoji", "Segoe UI Emoji";
+  overflow-x: hidden;
 }

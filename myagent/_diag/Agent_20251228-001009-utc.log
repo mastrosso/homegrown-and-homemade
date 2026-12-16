@@ -1,0 +1,89 @@
+﻿[2025-12-28 00:10:09Z INFO HostContext] HTTP Trace Environment Variable: ''
+[2025-12-28 00:10:09Z INFO HostContext] HTTP trace not enabled - environment variable not set or false
+[2025-12-28 00:10:09Z VERB AgentProcess] Entering MainAsync
+[2025-12-28 00:10:09Z INFO AgentProcess] Agent package linux-x64.
+[2025-12-28 00:10:09Z INFO AgentProcess] Running on Linux (X64).
+[2025-12-28 00:10:09Z INFO AgentProcess] RuntimeInformation: Linux Mint 22.1.
+[2025-12-28 00:10:09Z VERB Terminal] Entering Initialize
+[2025-12-28 00:10:09Z INFO AgentProcess] Version: 4.266.2
+[2025-12-28 00:10:09Z INFO AgentProcess] Commit: 8bd04534a6d7a6a1874cd11de367aa39f25fc9b2
+[2025-12-28 00:10:09Z INFO AgentProcess] Culture: en-US
+[2025-12-28 00:10:09Z INFO AgentProcess] UI Culture: en-US
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO AgentProcess] Validating directory permissions for: '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO AgentProcess] Successfully loaded 2 environment variables from .env file
+[2025-12-28 00:10:09Z VERB PromptManager] Entering Initialize
+[2025-12-28 00:10:09Z INFO CommandSettings] Run {
+  "Commit": false,
+  "Diagnostics": false,
+  "RunOnce": false,
+  "StartupType": null,
+  "DebugMode": false,
+  "Help": false,
+  "Version": false
+}
+[2025-12-28 00:10:09Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2025-12-28 00:10:09Z VERB Agent] Entering Initialize
+[2025-12-28 00:10:09Z VERB AgentProcess] Delegating command execution to Agent service
+[2025-12-28 00:10:09Z VERB Agent] Entering ExecuteCommand
+[2025-12-28 00:10:09Z VERB Agent] Initializing core services...
+[2025-12-28 00:10:09Z VERB VstsAgentWebProxy] Entering Initialize
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'Proxy': '/home/Mastrosso/homegrown-and-homemade/myagent/.proxy'
+[2025-12-28 00:10:09Z VERB VstsAgentWebProxy] Proxy address: 
+[2025-12-28 00:10:09Z INFO VstsAgentWebProxy] No proxy setting found.
+[2025-12-28 00:10:09Z VERB AgentCertificateManager] Entering Initialize
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'Certificates': '/home/Mastrosso/homegrown-and-homemade/myagent/.certificates'
+[2025-12-28 00:10:09Z INFO AgentCertificateManager] No certificate setting found.
+[2025-12-28 00:10:09Z VERB ConfigurationManager] Entering Initialize
+[2025-12-28 00:10:09Z VERB ConfigurationManager] Creating _store
+[2025-12-28 00:10:09Z VERB ConfigurationStore] Entering Initialize
+[2025-12-28 00:10:09Z INFO ConfigurationStore] currentAssemblyLocation: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] binPath: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] RootFolder: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'Agent': '/home/Mastrosso/homegrown-and-homemade/myagent/.agent'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] ConfigFilePath: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'Credentials': '/home/Mastrosso/homegrown-and-homemade/myagent/.credentials'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] CredFilePath: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'Service': '/home/Mastrosso/homegrown-and-homemade/myagent/.service'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] ServiceConfigFilePath: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'Autologon': '/home/Mastrosso/homegrown-and-homemade/myagent/.autologon'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] AutoLogonSettingsFilePath: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'Options': '/home/Mastrosso/homegrown-and-homemade/myagent/.options'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] RuntimeOptionsFilePath: {0}
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:10:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:10:09Z INFO HostContext] Well known config file 'SetupInfo': '/home/Mastrosso/homegrown-and-homemade/myagent/.setup_info'
+[2025-12-28 00:10:09Z INFO ConfigurationStore] SetupInfoFilePath: {0}
+[2025-12-28 00:10:09Z VERB ConfigurationManager] store created
+[2025-12-28 00:10:09Z VERB LocationServer] Entering Initialize
+[2025-12-28 00:10:09Z INFO Agent] Loading agent configuration from settings store
+[2025-12-28 00:10:09Z INFO ConfigurationManager] LoadSettings
+[2025-12-28 00:10:09Z INFO ConfigurationStore] IsConfigured()
+[2025-12-28 00:10:09Z INFO ConfigurationStore] IsConfigured: False
+[2025-12-28 00:10:09Z INFO ConfigurationManager] Is configured: False
+[2025-12-28 00:10:09Z ERR  Terminal] WRITE ERROR: An error occurred: Not configured
+[2025-12-28 00:10:09Z ERR  AgentProcess] Unhandled exception during agent startup - initialization failed
+[2025-12-28 00:10:09Z ERR  AgentProcess] System.InvalidOperationException: Not configured
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.LoadSettings() in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 76
+   at Microsoft.VisualStudio.Services.Agent.Listener.Agent.ExecuteCommand(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Agent.cs:line 197
+   at Microsoft.VisualStudio.Services.Agent.Listener.Program.MainAsync(IHostContext context, String[] args) in /mnt/vss/_work/1/s/src/Agent.Listener/Program.cs:line 172

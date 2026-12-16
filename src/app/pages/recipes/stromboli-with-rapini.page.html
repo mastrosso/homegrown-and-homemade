@@ -1,0 +1,340 @@
+<section
+  class="mx-auto max-w-6xl px-4
+         flex flex-col gap-8
+         items-center md:items-start bg-[#0b0b0b] pt-6 pb-10">
+
+  <!-- Header / Title -->
+  <div class="w-full">
+    <div class="flex flex-col gap-3">
+
+      <div class="flex items-center gap-3 mb-10 mt-4">
+        <a
+          routerLink="/recipes"
+          class="rounded-xl bg-purple-950 px-4 py-2 font-semibold
+                 text-yellow-400 border-2 border-yellow-500/90
+                 hover:bg-[#55ff00] hover:text-purple-950 hover:border-[#55ff00] transition"
+        >
+          ← Back to Recipes
+        </a>
+      </div>
+
+      <h1
+        class="text-[#55ff00] font-['Impact',monospace]
+               tracking-widest text-3xl md:text-4xl
+               drop-shadow-[0_0_10px_rgba(157,255,0,0.65)]">
+        {{ recipe.title }}
+      </h1>
+
+      @if (recipe.subtitle) {
+        <p
+          class="mb-7 mt-3 font-['Courier_New',monospace] text-[#55ff00]
+                 text-lg max-w-3xl
+                 drop-shadow-[0_0_6px_rgba(157,255,0,0.8)]
+                 drop-shadow-[0_0_12px_rgba(157,255,0,0.5)]">
+          {{ recipe.subtitle }}
+        </p>
+      }
+
+    </div>
+  </div>
+
+  <!-- ================= PC LAYOUT ================= -->
+  @if (app.isBrowser) {
+    <div class="grid w-full gap-6 md:grid-cols-2 items-start">
+
+  <!-- LEFT COLUMN -->
+  <div class="flex flex-col gap-6">
+
+          <div class="relative w-full p-4 mr-8 mb-4">
+<div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg mr-4"
+        aria-hidden="true">
+      </div>
+        <div class="relative rounded-2xl overflow-hidden border-2 border-yellow-400
+                    shadow-[0_0_2px_rgba(250,204,21,0.35)] mr-4">
+          <div class="aspect-video bg-black">
+            <iframe
+              class="w-full h-full"
+              [src]="videoUrl"
+              title="Recipe video"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+    <!-- INGREDIENTS CARD -->
+    <div class="relative w-full p-4 mr-8 mb-4">
+      <div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg mr-4"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl
+                  border border-[#2a003d]
+                  bg-[#0b0b0b] p-5 shadow-lg mb-3 mr-4">
+
+                  
+        <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+          Ingredients
+        </h2>
+
+        <ul class="mt-4 flex flex-col gap-2">
+          @for (item of recipe.ingredients; track trackByIndex($index)) {
+            <li class="font-['Courier_New',monospace] text-[#55ff00]">
+              • {{ item }}
+            </li>
+          }
+        </ul>
+      </div>
+    </div>
+
+    <!-- THUMBNAIL (UNDER INGREDIENTS) -->
+    <div class="relative w-full p-4 mr-8">
+      <div
+        class="absolute -inset-[4px] rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg mr-4"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative rounded-2xl overflow-hidden border-2 border-yellow-400
+                  shadow-[0_0_2px_rgba(250,204,21,0.35)] mr-4">
+        <div class="aspect-video bg-black/40">
+          <img
+            class="h-full w-full object-cover"
+            loading="lazy"
+            src="images/recipes/episode-one.png"
+            alt="Episode One thumbnail"
+          />
+        </div>
+      </div>
+
+      <div class="relative rounded-2xl overflow-hidden border-2 border-yellow-400
+                  shadow-[0_0_2px_rgba(250,204,21,0.35)] mr-4 mt-7">
+        <div class="aspect-video bg-black/40">
+          <img
+            class="h-full w-full object-cover"
+            loading="lazy"
+            src="images/recipes/stromboli.png"
+            alt="Episode One stromboli"
+          />
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div class="relative w-full">
+    <div
+      class="absolute -inset-1 rounded-2xl
+             bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+             blur-lg"
+      aria-hidden="true">
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl
+                border border-[#2a003d]
+                bg-[#0b0b0b] p-5 shadow-lg">
+
+      <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+        Method
+      </h2>
+
+      <ol class="mt-4 flex flex-col gap-3">
+        @for (step of recipe.steps; track trackByIndex($index)) {
+          <li class="flex gap-3">
+            <span
+              class="shrink-0 h-8 w-8 rounded-xl
+                     border-2 border-yellow-400
+                     text-yellow-400 bg-purple-950 font-['Impact',monospace]
+                     flex items-center justify-center">
+              {{ $index + 1 }}
+            </span>
+
+            <p class="font-['Courier_New',monospace] text-[#55ff00]">
+              {{ step }}
+            </p>
+          </li>
+        }
+      </ol>
+      @if (recipe.notes?.length) {
+      <div class="mt-6 border-t border-yellow-400/40 pt-4">
+        <h3 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-xl">
+          Notes
+        </h3>
+        <ul class="mt-3 flex flex-col gap-2">
+          @for (note of recipe.notes; track trackByIndex($index)) {
+            <li class="font-['Courier_New',monospace] text-[#55ff00]">
+              • {{ note }}
+            </li>
+          }
+        </ul>
+      </div>
+    }
+    </div>
+  </div>
+
+</div>
+
+  }
+
+  <!-- ================= MOBILE LAYOUT ================= -->
+  @if (app.isMobile) {
+    <div class="flex w-full flex-col gap-6">
+
+
+      <!-- VIDEO (UNDER INGREDIENTS) -->
+    <div class="relative w-full px-4 py-3 mr-8 mb-4">
+      <div
+        class="absolute -inset-[4px] rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg mr-4"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative rounded-2xl overflow-hidden border-2 border-yellow-400
+                  shadow-[0_0_2px_rgba(250,204,21,0.35)] mr-4">
+        <div class="aspect-video bg-black">
+          <iframe
+            class="w-full h-full"
+            [src]="videoUrl"
+            title="Recipe video"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+      </div>
+    </div>
+    
+      <!-- Ingredients -->
+      <div class="relative w-full mb-1">
+        <div
+          class="absolute -inset-1 rounded-2xl
+                 bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+                 blur-lg"
+          aria-hidden="true">
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl
+                    border border-[#2a003d]
+                    bg-[#0b0b0b] p-5 shadow-lg">
+
+          <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+            Ingredients
+          </h2>
+
+          <ul class="mt-4 flex flex-col gap-2">
+            @for (item of recipe.ingredients; track trackByIndex($index)) {
+              <li class="font-['Courier_New',monospace] text-[#55ff00]">
+                • {{ item }}
+              </li>
+            }
+          </ul>
+        </div>
+      </div>
+
+      <!-- Steps -->
+      <div class="relative w-full mb-1">
+        <div
+          class="absolute -inset-1 rounded-2xl
+                 bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+                 blur-lg"
+          aria-hidden="true">
+        </div>
+
+        <div class="relative overflow-hidden rounded-2xl
+                    border border-[#2a003d]
+                    bg-[#0b0b0b] p-5 shadow-lg">
+
+          <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+            Method
+          </h2>
+
+          <ol class="mt-4 flex flex-col gap-3">      
+            @for (step of recipe.steps; track trackByIndex($index)) {
+              <li class="flex gap-3">
+                <span
+                  class="shrink-0 h-8 w-8 rounded-xl
+                         border-2 border-yellow-400
+                         text-yellow-400 bg-purple-950 font-['Impact',monospace]
+                         flex items-center justify-center">
+                  {{ $index + 1 }}
+                </span>
+
+                <p class="font-['Courier_New',monospace] text-[#55ff00]">
+                  {{ step }}
+                </p>
+              </li>
+            }
+          </ol>
+
+          @if (recipe.notes?.length) {
+            <div class="mt-6 border-t border-yellow-400/40 pt-4">
+              <h3 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-xl">
+                Notes
+              </h3>
+              <ul class="mt-3 flex flex-col gap-2">
+                @for (note of recipe.notes; track trackByIndex($index)) {
+                  <li class="font-['Courier_New',monospace] text-[#55ff00]">
+                    • {{ note }}
+                  </li>
+                }
+              </ul>
+            </div>
+          }
+
+        </div>
+      </div>
+
+      <div class="relative w-full px-2 py-2 mr-8">
+        <div
+          class="absolute -inset-[2px] rounded-2xl
+                 bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+                 blur-md"
+          aria-hidden="true">
+        </div>
+        <div class="relative rounded-2xl overflow-hidden border-2 border-yellow-400
+                shadow-[0_0_1px_rgba(250,204,21,0.35)]">
+          <div class="aspect-video bg-black/40">
+            <img
+              class="h-full w-full object-cover"
+              loading="lazy"
+              src="images/recipes/episode-one.png"
+              alt="Episode One thumbnail"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="relative w-full px-2 py-2 mr-8 mb-4">
+        <div
+          class="absolute -inset-[2px] rounded-2xl
+                 bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+                 blur-md"
+          aria-hidden="true">
+        </div>
+        <div class="relative rounded-2xl overflow-hidden border-2 border-yellow-400
+                shadow-[0_0_1px_rgba(250,204,21,0.35)]">
+          <div class="aspect-video bg-black/40">
+            <img
+              class="h-full w-full object-cover"
+              loading="lazy"
+              src="images/recipes/stromboli.png"
+              alt="Episode One stromboli"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+  }
+
+</section>

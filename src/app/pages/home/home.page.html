@@ -1,0 +1,155 @@
+<section
+  class="mx-auto max-w-6xl px-4
+         flex flex-col gap-4
+         items-center md:items-start bg-[#0b0b0b]">
+
+  @if (app.isBrowser) {
+    <!-- ================= PC LAYOUT ================= -->
+    <div class="grid items-center gap-4 md:grid-cols-2">
+
+      <!-- LEFT COLUMN -->
+      <div class="flex flex-col gap-4">
+        <p
+          class="font-['Courier_New',monospace] text-[#55ff00]
+                 text-lg max-w-md
+                 drop-shadow-[0_0_6px_rgba(157,255,0,0.8)]
+                 drop-shadow-[0_0_12px_rgba(157,255,0,0.5)]">
+          a shady Italian chef and his garden 
+        </p>
+
+        <div class="mt-7 ml-4 flex flex-wrap gap-3 justify-center md:justify-start">
+
+            <a
+              routerLink="/recipes"
+              class="rounded-xl bg-purple-950
+       px-5 py-3 font-semibold
+       text-yellow-400
+       border-2 border-yellow-500/90
+       hover:bg-[#55ff00] hover:text-purple-950 hover:border-[#55ff00]
+       transition"
+            >
+              Browse Recipes
+            </a>
+                        <a
+              routerLink="/join-the-family"
+              class="rounded-xl bg-purple-950
+       px-5 py-3 font-semibold
+       text-yellow-400
+       border-2 border-yellow-500/90
+       hover:bg-[#55ff00] hover:text-purple-950 hover:border-[#55ff00]
+       transition"
+
+            >
+              Join The Family
+            </a>
+        </div>
+
+      </div>
+
+      <!-- RIGHT COLUMN -->
+      <div class="mt-9">
+        <ng-container *ngTemplateOutlet="heroImages"></ng-container>
+      </div>
+
+    </div>
+
+<div class="flex justify-center pb-7">
+  <p
+    class="text-xl text-[#55ff00] tracking-widest
+           drop-shadow-[0_0_6px_rgba(157,255,0,0.6)] font-['Impact',monospace] ml-2">
+    LEARN <span class="text-yellow-400">•</span>
+    CREATE <span class="text-yellow-400">•</span>
+    INSPIRE
+  </p>
+</div>
+
+  } 
+  @if (app.isMobile) {
+    <!-- ================= MOBILE LAYOUT ================= -->
+    <div class="flex flex-col items-center gap-7">
+
+      <p
+        class="font-['Courier_New',monospace] text-[#55ff00]
+               text-lg text-center
+               drop-shadow-[0_0_6px_rgba(157,255,0,0.8)]
+               drop-shadow-[0_0_12px_rgba(157,255,0,0.5)] pt-5 mt-5 pb-3 mb-3">
+        a shady Italian chef and his garden 
+      </p>
+
+      <div class="w-full">
+        <ng-container *ngTemplateOutlet="heroImages"></ng-container>
+      </div>
+
+      <div class="flex gap-4 pt-5 mt-5">
+            <a
+              routerLink="/recipes"
+              class="rounded-xl bg-purple-950
+       px-5 py-3 font-semibold
+       text-yellow-400
+       border-2 border-yellow-500/90
+       hover:bg-green-500/30
+       transition"
+
+            >
+              Browse Recipes
+            </a>
+                    <a
+              routerLink="/join-the-family"
+              class="rounded-xl bg-purple-950
+       px-5 py-3 font-semibold
+       text-yellow-400
+       border-2 border-yellow-500/90
+       hover:bg-green-500/30
+       transition"
+
+            >
+              Join The Family
+            </a>
+      </div>
+      <div class="flex mt-4">
+        <p class="text-lg text-[#55ff00] text-center font-['Impact',monospace]">
+          LEARN <span class="text-yellow-400">•</span>
+          CREATE <span class="text-yellow-400">•</span>
+          INSPIRE
+        </p>
+      </div>
+    </div>
+  }
+
+</section>
+
+<ng-template #heroImages>
+  <div class="relative mt-4">
+
+    <div
+      class="absolute -inset-1 rounded-2xl
+             bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+             blur-lg"
+      aria-hidden="true">
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl
+                border border-[#2a003d]
+                bg-purple-950 p-4 shadow-lg">
+
+      <div class="grid gap-4 sm:grid-cols-2">
+        <div class="col-span-2 rounded-xl overflow-hidden
+                    border-4 border-yellow-400
+                    shadow-[0_0_5px_rgba(250,204,21,0.7)]">
+          <img src="../images/HomegrownAndHomemadeBanner.jpg" />
+        </div>
+
+        <div class="rounded-xl overflow-hidden border-4 border-yellow-400
+                    shadow-[0_0_5px_rgba(250,204,21,0.7)]">
+          <img src="../images/HomeGrownAndHomeMade2.jpg" />
+        </div>
+
+        <div class="rounded-xl overflow-hidden border-4 border-yellow-400
+                    shadow-[0_0_5px_rgba(250,204,21,0.7)]">
+          <img src="../images/HomegrownAndHomeMade3.jpg" />
+        </div>
+      </div>
+
+    </div>
+  </div>
+</ng-template>

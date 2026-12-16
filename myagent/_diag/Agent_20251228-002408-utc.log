@@ -1,0 +1,621 @@
+﻿[2025-12-28 00:24:08Z INFO HostContext] HTTP Trace Environment Variable: ''
+[2025-12-28 00:24:08Z INFO HostContext] HTTP trace not enabled - environment variable not set or false
+[2025-12-28 00:24:08Z VERB AgentProcess] Entering MainAsync
+[2025-12-28 00:24:08Z INFO AgentProcess] Agent package linux-x64.
+[2025-12-28 00:24:08Z INFO AgentProcess] Running on Linux (X64).
+[2025-12-28 00:24:08Z INFO AgentProcess] RuntimeInformation: Linux Mint 22.1.
+[2025-12-28 00:24:08Z VERB Terminal] Entering Initialize
+[2025-12-28 00:24:08Z INFO AgentProcess] Version: 4.266.2
+[2025-12-28 00:24:08Z INFO AgentProcess] Commit: 8bd04534a6d7a6a1874cd11de367aa39f25fc9b2
+[2025-12-28 00:24:08Z INFO AgentProcess] Culture: en-US
+[2025-12-28 00:24:08Z INFO AgentProcess] UI Culture: en-US
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO AgentProcess] Validating directory permissions for: '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO AgentProcess] Successfully loaded 2 environment variables from .env file
+[2025-12-28 00:24:08Z VERB PromptManager] Entering Initialize
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.Password
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.ProxyPassword
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.SslClientCert
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.Token
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.WindowsLogonPassword
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.TenantId
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.ClientId
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO HostContext] Setting up value for origin: Configure.ClientSecret
+[2025-12-28 00:24:08Z INFO HostContext] Value is empty.
+[2025-12-28 00:24:08Z INFO CommandSettings] Configure {
+  "AcceptTeeEula": false,
+  "AddDeploymentGroupTags": false,
+  "AddEnvironmentVirtualMachineResourceTags": false,
+  "AddMachineGroupTags": false,
+  "AlwaysExtractTask": false,
+  "Agent": null,
+  "CollectionName": null,
+  "DeploymentGroup": false,
+  "DeploymentGroupName": null,
+  "DeploymentGroupTags": null,
+  "DeploymentPool": false,
+  "DeploymentPoolName": null,
+  "EnableServiceSidTypeUnrestricted": false,
+  "EnvironmentVMResource": false,
+  "EnvironmentName": null,
+  "EnvironmentVMResourceTags": null,
+  "GitUseSChannel": false,
+  "DisableLogUploads": false,
+  "ReStreamLogsToFiles": false,
+  "MachineGroup": false,
+  "MachineGroupName": null,
+  "MachineGroupTags": null,
+  "MonitorSocketAddress": null,
+  "NotificationPipeName": null,
+  "NotificationSocketAddress": null,
+  "NoRestart": false,
+  "OverwriteAutoLogon": false,
+  "Pool": null,
+  "ProjectName": null,
+  "ProxyPassword": null,
+  "ProxyUserName": null,
+  "ProxyUrl": null,
+  "UseBasicAuthForProxy": false,
+  "Replace": false,
+  "RunAsAutoLogon": false,
+  "RunAsService": false,
+  "RunOnce": false,
+  "PreventServiceStart": false,
+  "SslCACert": null,
+  "SslClientCert": null,
+  "SslClientCertArchive": null,
+  "SslClientCertKey": null,
+  "SslClientCertPassword": null,
+  "SslSkipCertValidation": false,
+  "Url": null,
+  "WindowsLogonAccount": null,
+  "WindowsLogonPassword": null,
+  "Work": null,
+  "Auth": null,
+  "LaunchBrowser": false,
+  "Password": null,
+  "Token": null,
+  "Unattended": false,
+  "UserName": null,
+  "ClientId": null,
+  "TenantId": null,
+  "ClientSecret": null,
+  "Help": false,
+  "Version": false
+}
+[2025-12-28 00:24:08Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2025-12-28 00:24:08Z VERB Agent] Entering Initialize
+[2025-12-28 00:24:08Z VERB AgentProcess] Delegating command execution to Agent service
+[2025-12-28 00:24:08Z VERB Agent] Entering ExecuteCommand
+[2025-12-28 00:24:08Z VERB Agent] Initializing core services...
+[2025-12-28 00:24:08Z VERB VstsAgentWebProxy] Entering Initialize
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'Proxy': '/home/Mastrosso/homegrown-and-homemade/myagent/.proxy'
+[2025-12-28 00:24:08Z VERB VstsAgentWebProxy] Proxy address: 
+[2025-12-28 00:24:08Z INFO VstsAgentWebProxy] No proxy setting found.
+[2025-12-28 00:24:08Z VERB AgentCertificateManager] Entering Initialize
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'Certificates': '/home/Mastrosso/homegrown-and-homemade/myagent/.certificates'
+[2025-12-28 00:24:08Z INFO AgentCertificateManager] No certificate setting found.
+[2025-12-28 00:24:08Z VERB ConfigurationManager] Entering Initialize
+[2025-12-28 00:24:08Z VERB ConfigurationManager] Creating _store
+[2025-12-28 00:24:08Z VERB ConfigurationStore] Entering Initialize
+[2025-12-28 00:24:08Z INFO ConfigurationStore] currentAssemblyLocation: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] binPath: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] RootFolder: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'Agent': '/home/Mastrosso/homegrown-and-homemade/myagent/.agent'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] ConfigFilePath: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'Credentials': '/home/Mastrosso/homegrown-and-homemade/myagent/.credentials'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] CredFilePath: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'Service': '/home/Mastrosso/homegrown-and-homemade/myagent/.service'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] ServiceConfigFilePath: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'Autologon': '/home/Mastrosso/homegrown-and-homemade/myagent/.autologon'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] AutoLogonSettingsFilePath: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'Options': '/home/Mastrosso/homegrown-and-homemade/myagent/.options'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] RuntimeOptionsFilePath: {0}
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:08Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:08Z INFO HostContext] Well known config file 'SetupInfo': '/home/Mastrosso/homegrown-and-homemade/myagent/.setup_info'
+[2025-12-28 00:24:08Z INFO ConfigurationStore] SetupInfoFilePath: {0}
+[2025-12-28 00:24:08Z VERB ConfigurationManager] store created
+[2025-12-28 00:24:08Z VERB LocationServer] Entering Initialize
+[2025-12-28 00:24:08Z INFO Terminal] WRITE LINE: 
+  ___                      ______ _            _ _
+ / _ \                     | ___ (_)          | (_)
+/ /_\ \_____   _ _ __ ___  | |_/ /_ _ __   ___| |_ _ __   ___  ___
+|  _  |_  / | | | '__/ _ \ |  __/| | '_ \ / _ \ | | '_ \ / _ \/ __|
+| | | |/ /| |_| | | |  __/ | |   | | |_) |  __/ | | | | |  __/\__ \
+\_| |_/___|\__,_|_|  \___| \_|   |_| .__/ \___|_|_|_| |_|\___||___/
+                                   | |
+        agent v4.266.2             |_|          (commit 8bd0453)
+
+[2025-12-28 00:24:08Z INFO ConfigurationManager] Agent configuration initiated - OS: Linux, Architecture: X64, AgentVersion: 4.266.2
+[2025-12-28 00:24:08Z INFO ConfigurationStore] IsConfigured()
+[2025-12-28 00:24:08Z INFO ConfigurationStore] IsConfigured: False
+[2025-12-28 00:24:08Z INFO ConfigurationManager] Is configured: False
+[2025-12-28 00:24:08Z INFO CommandSettings] Flag 'usebasicauthforproxy': 'False'
+[2025-12-28 00:24:08Z INFO CommandSettings] Flag 'sslskipcertvalidation': 'False'
+[2025-12-28 00:24:09Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:24:09Z INFO Terminal] WRITE LINE: >> End User License Agreements:
+[2025-12-28 00:24:09Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:24:09Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:24:09Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:24:09Z INFO Terminal] WRITE LINE: Building sources from a TFVC repository requires accepting the Team Explorer Everywhere End User License Agreement. This step is not required for building sources from Git repositories.
+
+A copy of the Team Explorer Everywhere license agreement can be found at:
+  /home/Mastrosso/homegrown-and-homemade/myagent/license.html
+[2025-12-28 00:24:09Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:24:09Z INFO CommandSettings] Flag 'acceptteeeula': 'False'
+[2025-12-28 00:24:09Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:24:09Z INFO PromptManager] ReadValue
+[2025-12-28 00:24:09Z INFO Terminal] WRITE: Enter (Y/N) Accept the Team Explorer Everywhere license agreement now? (press enter for N) > 
+[2025-12-28 00:24:09Z INFO Terminal] READ LINE
+[2025-12-28 00:24:11Z INFO Terminal] Read value: 'Y'
+[2025-12-28 00:24:11Z INFO CommandSettings] Flag 'deploymentgroup': 'False'
+[2025-12-28 00:24:11Z INFO CommandSettings] Flag 'deploymentpool': 'False'
+[2025-12-28 00:24:11Z INFO CommandSettings] Flag 'environment': 'False'
+[2025-12-28 00:24:11Z INFO CommandSettings] Flag 'deploymentgroup': 'False'
+[2025-12-28 00:24:11Z INFO CommandSettings] Flag 'environment': 'False'
+[2025-12-28 00:24:11Z INFO ConfigurationManager] Agent type determined from command - Type: 'BuildReleasesAgentConfiguration', IsDeploymentGroup: False, IsEnvironmentVM: False
+[2025-12-28 00:24:11Z VERB ExtensionManager] Entering Initialize
+[2025-12-28 00:24:11Z INFO ExtensionManager] Getting extensions for interface: '{0}'
+[2025-12-28 00:24:11Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider, Agent.Listener
+[2025-12-28 00:24:11Z VERB BuildReleasesAgentConfigProvider] Entering Initialize
+[2025-12-28 00:24:11Z VERB AgentServer] Entering Initialize
+[2025-12-28 00:24:11Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.DeploymentGroupAgentConfigProvider, Agent.Listener
+[2025-12-28 00:24:11Z VERB DeploymentGroupAgentConfigProvider] Entering Initialize
+[2025-12-28 00:24:11Z VERB DeploymentGroupServer] Entering Initialize
+[2025-12-28 00:24:11Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.SharedDeploymentAgentConfigProvider, Agent.Listener
+[2025-12-28 00:24:11Z VERB SharedDeploymentAgentConfigProvider] Entering Initialize
+[2025-12-28 00:24:11Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.EnvironmentVMResourceConfigProvider, Agent.Listener
+[2025-12-28 00:24:11Z VERB EnvironmentVMResourceConfigProvider] Entering Initialize
+[2025-12-28 00:24:11Z VERB EnvironmentsServer] Entering Initialize
+[2025-12-28 00:24:11Z INFO ConfigurationManager] Configuration provider resolved - Provider: 'BuildReleasesAgentConfigProvider' for agent type: 'BuildReleasesAgentConfiguration'
+[2025-12-28 00:24:11Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:24:11Z INFO Terminal] WRITE LINE: >> Connect:
+[2025-12-28 00:24:11Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:24:11Z INFO CommandSettings] Arg 'url': ''
+[2025-12-28 00:24:11Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:24:11Z INFO PromptManager] ReadValue
+[2025-12-28 00:24:11Z INFO Terminal] WRITE: Enter server URL > 
+[2025-12-28 00:24:11Z INFO Terminal] READ LINE
+[2025-12-28 00:24:22Z INFO Terminal] Read value: 'https://dev.azure.com/homegrownandhomemade'
+[2025-12-28 00:24:22Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:24:22Z INFO ConfigurationManager] Server URL configured - URL: 'https://dev.azure.com/homegrownandhomemade', IsUnattended: False
+[2025-12-28 00:24:22Z INFO ConfigurationManager] GetCredentialProvider
+[2025-12-28 00:24:22Z VERB CredentialManager] Entering Initialize
+[2025-12-28 00:24:22Z INFO CommandSettings] Arg 'auth': ''
+[2025-12-28 00:24:22Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:24:22Z INFO PromptManager] ReadValue
+[2025-12-28 00:24:22Z INFO Terminal] WRITE: Enter authentication type (press enter for PAT) > 
+[2025-12-28 00:24:22Z INFO Terminal] READ LINE
+[2025-12-28 00:24:29Z INFO Terminal] Read value: 'PAY'
+[2025-12-28 00:24:29Z INFO PromptManager] Invalid value.
+[2025-12-28 00:24:29Z INFO Terminal] WRITE LINE: Enter a valid value for authentication type.
+[2025-12-28 00:24:29Z INFO Terminal] WRITE: Enter authentication type (press enter for PAT) > 
+[2025-12-28 00:24:29Z INFO Terminal] READ LINE
+[2025-12-28 00:24:34Z INFO Terminal] Read value: ''
+[2025-12-28 00:24:34Z INFO PromptManager] Falling back to the default: 'PAT'
+[2025-12-28 00:24:34Z INFO ConfigurationManager] Creating credential for auth: PAT
+[2025-12-28 00:24:34Z INFO CredentialManager] GetCredentialProvider
+[2025-12-28 00:24:34Z INFO CredentialManager] Creating type PAT
+[2025-12-28 00:24:34Z INFO CredentialManager] Creating credential type: PAT
+[2025-12-28 00:24:34Z VERB CredentialManager] Created credential type
+[2025-12-28 00:24:34Z INFO PersonalAccessToken] EnsureCredential
+[2025-12-28 00:24:34Z INFO CommandSettings] Arg 'token': ''
+[2025-12-28 00:24:34Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:24:34Z INFO PromptManager] ReadValue
+[2025-12-28 00:24:34Z INFO Terminal] WRITE: Enter personal access token > 
+[2025-12-28 00:24:34Z INFO Terminal] READ SECRET
+[2025-12-28 00:25:26Z INFO HostContext] Setting up value for origin: Terminal.ReadSecret
+[2025-12-28 00:25:26Z INFO Terminal] Read value: '***'
+[2025-12-28 00:25:26Z INFO ConfigurationManager] cred retrieved
+[2025-12-28 00:25:26Z INFO CommandSettings] Flag 'sslskipcertvalidation': 'False'
+[2025-12-28 00:25:26Z INFO PersonalAccessToken] GetVssCredentials
+[2025-12-28 00:25:26Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2025-12-28 00:25:26Z INFO PersonalAccessToken] cred created
+[2025-12-28 00:25:27Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:25:27Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:25:27Z VERB VisualStudioServices] Created Basic issued token provider instance 32057793 (Basic)
+[2025-12-28 00:25:28Z VERB VisualStudioServices] Basic issued token provider instance 32057793 validated token instance 13224547
+[2025-12-28 00:25:28Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:25:28Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:25:28Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:25:28Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:25:28Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:25:28Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:25:28Z INFO ConfigurationManager] Server type detection completed - IsHostedServer: True
+[2025-12-28 00:25:28Z INFO PersonalAccessToken] GetVssCredentials
+[2025-12-28 00:25:28Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2025-12-28 00:25:28Z INFO PersonalAccessToken] cred created
+[2025-12-28 00:25:28Z INFO Terminal] WRITE LINE: Connecting to server ...
+[2025-12-28 00:25:28Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2025-12-28 00:25:28Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:25:28Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:25:28Z VERB VisualStudioServices] Created Basic issued token provider instance 20411062 (Basic)
+[2025-12-28 00:25:29Z VERB VisualStudioServices] Basic issued token provider instance 20411062 validated token instance 40514513
+[2025-12-28 00:25:29Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:25:29Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:25:29Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-12-28 00:25:29Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:25:29Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:25:29Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-12-28 00:25:29Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:25:29Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:25:29Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:25:29Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:25:29Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:25:29Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:25:29Z INFO ConfigurationManager] Test Connection complete.
+[2025-12-28 00:25:29Z VERB RSAFileKeyManager] Entering Initialize
+[2025-12-28 00:25:29Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:25:29Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:25:29Z INFO HostContext] Well known config file 'RSACredentials': '/home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams'
+[2025-12-28 00:25:29Z INFO RSAFileKeyManager] Found existing RSA key parameters file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:25:29Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:25:29Z INFO Terminal] WRITE LINE: >> Register Agent:
+[2025-12-28 00:25:29Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:25:29Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:25:29Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:25:29Z INFO PromptManager] ReadValue
+[2025-12-28 00:25:29Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:25:29Z INFO Terminal] READ LINE
+[2025-12-28 00:26:01Z INFO Terminal] Read value: 'HomegrownAndHomemadeLocal'
+[2025-12-28 00:26:01Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:26:01Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools with status code 200
+[2025-12-28 00:26:01Z INFO BuildReleasesAgentConfigProvider] Found pool HomegrownAndHomemadeLocal with id 10 and name HomegrownAndHomemadeLocal
+[2025-12-28 00:26:01Z INFO ConfigurationManager] Pool resolution successful - PoolId: 10, PoolName: 'HomegrownAndHomemadeLocal'
+[2025-12-28 00:26:01Z INFO CommandSettings] Arg 'agent': ''
+[2025-12-28 00:26:01Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:26:01Z INFO PromptManager] ReadValue
+[2025-12-28 00:26:01Z INFO Terminal] WRITE: Enter agent name (press enter for owner-HP-250-G8-Notebook-PC) > 
+[2025-12-28 00:26:01Z INFO Terminal] READ LINE
+[2025-12-28 00:26:19Z INFO Terminal] Read value: 'HomegrownAndHomemade'
+[2025-12-28 00:26:19Z INFO ConfigurationManager] Agent registration attempt - Name: 'HomegrownAndHomemade', Pool: 'HomegrownAndHomemadeLocal' (ID: 10)
+[2025-12-28 00:26:19Z INFO Terminal] WRITE LINE: Scanning for tool capabilities.
+[2025-12-28 00:26:19Z VERB CapabilitiesManager] Entering Initialize
+[2025-12-28 00:26:19Z VERB CapabilitiesManager] Entering GetCapabilitiesAsync
+[2025-12-28 00:26:19Z INFO ExtensionManager] Getting extensions for interface: '{0}'
+[2025-12-28 00:26:19Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.AgentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-12-28 00:26:19Z VERB AgentCapabilitiesProvider] Entering Initialize
+[2025-12-28 00:26:19Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.EnvironmentCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-12-28 00:26:19Z VERB EnvironmentCapabilitiesProvider] Entering Initialize
+[2025-12-28 00:26:19Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.NixCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-12-28 00:26:19Z VERB NixCapabilitiesProvider] Entering Initialize
+[2025-12-28 00:26:19Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Capabilities.UserCapabilitiesProvider, Microsoft.VisualStudio.Services.Agent
+[2025-12-28 00:26:19Z VERB UserCapabilitiesProvider] Entering Initialize
+[2025-12-28 00:26:19Z VERB EnvironmentCapabilitiesProvider] Entering GetCapabilitiesAsync
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding '_': './bin/Agent.Listener'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'CINNAMON_VERSION': '6.4.8'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'COLORTERM': 'truecolor'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'DESKTOP_SESSION': 'cinnamon'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'DISPLAY': ':0'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GDM_LANG': 'en_US'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GDMSESSION': 'cinnamon'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GNOME_TERMINAL_SCREEN': '/org/gnome/Terminal/screen/36b466f0_cadf_4eb1_ba8d_9be3538fba4a'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GNOME_TERMINAL_SERVICE': ':1.111'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GPG_AGENT_INFO': '/run/user/1000/gnupg/S.gpg-agent:0:1'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GTK_MODULES': 'gail:atk-bridge'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'GTK3_MODULES': 'xapp-gtk3-module'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'HOME': '/home/Mastrosso'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'LANG': 'en_US.UTF-8'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'LANGUAGE': 'en_US'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'LESSCLOSE': '/usr/bin/lesspipe %s %s'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'LESSOPEN': '| /usr/bin/lesspipe %s'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'LOGNAME': 'Mastrosso'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Skipping: 'LS_COLORS'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'NVM_BIN': '/home/Mastrosso/.nvm/versions/node/v24.12.0/bin'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'NVM_CD_FLAGS': ''
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'NVM_DIR': '/home/Mastrosso/.nvm'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'NVM_INC': '/home/Mastrosso/.nvm/versions/node/v24.12.0/include/node'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'OLDPWD': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'PATH': '/home/Mastrosso/.nvm/versions/node/v24.12.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'PWD': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'QT_ACCESSIBILITY': '1'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'SESSION_MANAGER': 'local/owner-HP-250-G8-Notebook-PC:@/tmp/.ICE-unix/1235,unix/owner-HP-250-G8-Notebook-PC:/tmp/.ICE-unix/1235'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'SHELL': '/bin/bash'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Skipping: 'SHLVL'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Skipping: 'TERM'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'USER': 'Mastrosso'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'VTE_VERSION': '7600'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XAUTHORITY': '/home/Mastrosso/.Xauthority'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-cinnamon:/etc/xdg'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_CURRENT_DESKTOP': 'X-Cinnamon'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_DATA_DIRS': '/usr/share/cinnamon:/usr/share/gnome:/home/Mastrosso/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_GREETER_DATA_DIR': '/var/lib/lightdm-data/Mastrosso'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_RUNTIME_DIR': '/run/user/1000'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SEAT': 'seat0'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SEAT_PATH': '/org/freedesktop/DisplayManager/Seat0'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_CLASS': 'user'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_DESKTOP': 'cinnamon'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_ID': 'c2'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_PATH': '/org/freedesktop/DisplayManager/Session0'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_SESSION_TYPE': 'x11'
+[2025-12-28 00:26:19Z INFO EnvironmentCapabilitiesProvider] Adding 'XDG_VTNR': '7'
+[2025-12-28 00:26:19Z VERB NixCapabilitiesProvider] Entering GetCapabilitiesAsync
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'android'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: 'tools/android'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: '/home/Mastrosso/Library/Developer/Xamarin/android-sdk-macosx/tools/android'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'ant'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'waagent'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'bundle'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'clang'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'cmake'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'curl'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Adding 'curl': '/usr/bin/curl'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'docker'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'dotnet'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'git'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Adding 'git': '/usr/bin/git'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'gulp'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'java'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'javac'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'make'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Adding 'make': '/usr/bin/make'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'mvn'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'xbuild'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Mono.framework/Commands/xbuild'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'msbuild'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Mono.framework/Commands/msbuild'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'node'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Adding 'node.js': '/home/Mastrosso/.nvm/versions/node/v24.12.0/bin/node'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'nodejs'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'npm'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Adding 'npm': '/home/Mastrosso/.nvm/versions/node/v24.12.0/bin/npm'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'python'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'python3'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Adding 'python3': '/usr/bin/python3'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'sh'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Location: '{matches.First()}'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Adding 'sh': '/usr/bin/sh'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'svn'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'ruby'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'rake'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'svn'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'mdtool'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: '/Applications/Xamarin Studio.app/Contents/MacOS/mdtool'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: '/Applications/Visual Studio.app/Contents/MacOS/vstool'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'generator'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Xamarin.Android.framework/Commands/generator'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Checking file: '/Library/Frameworks/Xamarin.Android.framework/Versions/Current/Version'
+[2025-12-28 00:26:19Z VERB CapabilitiesBuilder] Entering CheckToolOutputAsync
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Which: 'xcode-select'
+[2025-12-28 00:26:19Z INFO CapabilitiesBuilder] Not found.
+[2025-12-28 00:26:19Z VERB UserCapabilitiesProvider] Entering GetCapabilitiesAsync
+[2025-12-28 00:26:19Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:26:19Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:19Z INFO AgentCapabilitiesProvider] Adding 'Agent.Name': 'HomegrownAndHomemade'
+[2025-12-28 00:26:19Z INFO AgentCapabilitiesProvider] Adding 'Agent.OS': 'Linux'
+[2025-12-28 00:26:19Z INFO AgentCapabilitiesProvider] Adding 'Agent.OSArchitecture': 'X64'
+[2025-12-28 00:26:19Z INFO AgentCapabilitiesProvider] Adding 'InteractiveSession': 'True'
+[2025-12-28 00:26:19Z INFO AgentCapabilitiesProvider] Adding 'Agent.Version': '4.266.2'
+[2025-12-28 00:26:19Z INFO AgentCapabilitiesProvider] Adding 'Agent.ComputerName': 'owner-HP-250-G8-Notebook-PC'
+[2025-12-28 00:26:19Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:26:19Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:19Z INFO AgentCapabilitiesProvider] Adding 'Agent.HomeDirectory': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:19Z INFO ConfigurationManager] System capabilities scan completed - Found 61 capabilities: [_=./bin/Agent.Listener, CINNAMON_VERSION=6.4.8, COLORTERM=truecolor, DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus, DESKTOP_SESSION=cinnamon...]
+[2025-12-28 00:26:19Z INFO Terminal] WRITE LINE: Connecting to the server.
+[2025-12-28 00:26:19Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools/10/agents
+[2025-12-28 00:26:19Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools/10/agents with status code 200
+[2025-12-28 00:26:19Z VERB BuildReleasesAgentConfigProvider] Returns 0 agents
+[2025-12-28 00:26:19Z INFO ConfigurationManager] No existing agent found - creating new agent registration
+[2025-12-28 00:26:19Z VERB VisualStudioServices] Started POST request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools/10/agents
+[2025-12-28 00:26:19Z VERB VisualStudioServices] Finished POST request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools/10/agents with status code 200
+[2025-12-28 00:26:19Z INFO Terminal] WRITE LINE: Successfully added the agent
+[2025-12-28 00:26:19Z INFO ConfigurationManager] Agent server url resolve by server: 'https://dev.azure.com/homegrownandhomemade/'.
+[2025-12-28 00:26:19Z INFO ConfigurationStore] Saving OAuth credential @ /home/Mastrosso/homegrown-and-homemade/myagent/.credentials
+[2025-12-28 00:26:19Z INFO ConfigurationStore] Credentials Saved.
+[2025-12-28 00:26:19Z INFO Terminal] WRITE LINE: Testing agent connection.
+[2025-12-28 00:26:19Z INFO ConfigurationStore] HasCredentials()
+[2025-12-28 00:26:19Z INFO ConfigurationStore] stored True
+[2025-12-28 00:26:19Z INFO CredentialManager] GetCredentialProvider
+[2025-12-28 00:26:19Z INFO CredentialManager] Creating type OAuth
+[2025-12-28 00:26:19Z INFO CredentialManager] Creating credential type: OAuth
+[2025-12-28 00:26:19Z VERB CredentialManager] Created credential type
+[2025-12-28 00:26:19Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:26:19Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2025-12-28 00:26:19Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:26:19Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:26:19Z VERB VisualStudioServices] Created OAuth issued token provider instance 36017468 (Bearer)
+[2025-12-28 00:26:20Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: a54686a0-0cf5-4acd-bd6c-bb7b12c09813
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 86b3149a-59ed-40b2-9b4d-c50678f71176
+X-TFS-Session: bfa5e1eb-6c1b-450f-980a-beedbadb9fc5
+X-VSS-E2EID: 9fc391ef-064a-4820-9134-4e8bb16e2664
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2FconnectionData%3FconnectOptions%3D1%26lastChangeId%3D-1%26lastChangeId64%3D-1&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=a66f5e26-df98-4b18-8407-ea9e7eca978d#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 9567BD78D5504166AE3BE1FAFFD9DB44 Ref B: EWR311000107019 Ref C: 2025-12-28T00:26:20Z
+Date: Sun, 28 Dec 2025 00:26:19 GMT
+
+[2025-12-28 00:26:20Z VERB VisualStudioServices] Started authentication
+[2025-12-28 00:26:20Z VERB VisualStudioServices] OAuth issued token provider instance 36017468 is acquiring a token
+[2025-12-28 00:26:20Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:26:20Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:26:21Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-12-28 00:26:21Z VERB VisualStudioServices] OAuth issued token provider instance 36017468 acquired new token instance 43572639
+[2025-12-28 00:26:21Z VERB VisualStudioServices] Finished authentication
+[2025-12-28 00:26:21Z VERB VisualStudioServices] OAuth issued token provider instance 36017468 validated token instance 43572639
+[2025-12-28 00:26:21Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:26:21Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:26:21Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-12-28 00:26:21Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:26:21Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:26:21Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-12-28 00:26:21Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:26:21Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:26:21Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:26:21Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:26:21Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:26:21Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:26:22Z INFO CommandSettings] Arg 'work': ''
+[2025-12-28 00:26:22Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:26:22Z INFO PromptManager] ReadValue
+[2025-12-28 00:26:22Z INFO Terminal] WRITE: Enter work folder (press enter for _work) > 
+[2025-12-28 00:26:22Z INFO Terminal] READ LINE
+[2025-12-28 00:26:31Z INFO Terminal] Read value: ''
+[2025-12-28 00:26:31Z INFO PromptManager] Falling back to the default: '_work'
+[2025-12-28 00:26:31Z INFO CommandSettings] Flag 'disableloguploads': 'False'
+[2025-12-28 00:26:31Z INFO CommandSettings] Flag 'restreamlogstofiles': 'False'
+[2025-12-28 00:26:31Z INFO CommandSettings] Flag 'alwaysextracttask': 'False'
+[2025-12-28 00:26:31Z INFO ConfigurationStore] Saving agent settings.
+[2025-12-28 00:26:31Z INFO ConfigurationStore] Settings Saved.
+[2025-12-28 00:26:31Z INFO Terminal] WRITE LINE: 2025-12-28 00:26:31Z: Settings Saved.
+[2025-12-28 00:26:31Z VERB SystemDControlManager] Entering Initialize
+[2025-12-28 00:26:31Z VERB SystemDControlManager] Entering CalculateServiceName
+[2025-12-28 00:26:31Z VERB SystemDControlManager] Calculated service name is too long (> 80 chars). Trying again by calculating a shorter name.
+[2025-12-28 00:26:31Z INFO SystemDControlManager] Service name 'vsts.agent.homegrownandhomemade.HomegrownAndHomemadeLocal.HomegrownAndHo.service' display name 'Azure Pipelines Agent (homegrownandhomemade.HomegrownAndHomemadeLocal.HomegrownAndHomemade)' will be used for service configuration.
+[2025-12-28 00:26:31Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:26:31Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:31Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:26:31Z VERB UnixUtil] Entering Initialize
+[2025-12-28 00:26:31Z VERB UnixUtil] Entering ChmodAsync
+[2025-12-28 00:26:31Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:26:31Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:31Z VERB UnixUtil] Entering ExecAsync
+[2025-12-28 00:26:31Z INFO UnixUtil] Which: 'chmod'
+[2025-12-28 00:26:31Z INFO UnixUtil] Location: '{matches.First()}'
+[2025-12-28 00:26:31Z INFO UnixUtil] Running /usr/bin/chmod 755 "/home/Mastrosso/homegrown-and-homemade/myagent/svc.sh"
+[2025-12-28 00:26:31Z VERB ProcessInvokerWrapper] Entering Initialize
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper] Starting process:
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   File name: '/usr/bin/chmod'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Arguments: '755 "/home/Mastrosso/homegrown-and-homemade/myagent/svc.sh"'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Working directory: '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Require exit code zero: 'True'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'False'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   High priority process: 'False'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   ContinueAfterCancelProcessTreeKillAttempt: 'False'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Sigint timeout: '00:00:07.5000000'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Sigterm timeout: '00:00:02.5000000'
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper]   Try to use graceful shutdown: False
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper] Exited process
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper] Process started, waiting for process exit.
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2025-12-28 00:26:31Z INFO ProcessInvokerWrapper] Finished process and elapsed time 00:00:00.0073184.
+[2025-12-28 00:26:31Z VERB TelemetryPublisher] Entering Initialize
+[2025-12-28 00:26:31Z VERB CustomerIntelligenceServer] Entering Initialize
+[2025-12-28 00:26:31Z INFO ConfigurationStore] HasCredentials()
+[2025-12-28 00:26:31Z INFO ConfigurationStore] stored True
+[2025-12-28 00:26:31Z INFO CredentialManager] GetCredentialProvider
+[2025-12-28 00:26:31Z INFO CredentialManager] Creating type OAuth
+[2025-12-28 00:26:31Z INFO CredentialManager] Creating credential type: OAuth
+[2025-12-28 00:26:31Z VERB CredentialManager] Created credential type
+[2025-12-28 00:26:31Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:26:31Z INFO ConfigurationManager] LoadSettings
+[2025-12-28 00:26:31Z INFO ConfigurationStore] IsConfigured()
+[2025-12-28 00:26:31Z INFO ConfigurationStore] IsConfigured: True
+[2025-12-28 00:26:31Z INFO ConfigurationManager] Is configured: True
+[2025-12-28 00:26:31Z INFO ConfigurationStore] Read setting file: 228 chars
+[2025-12-28 00:26:31Z INFO ConfigurationManager] Settings Loaded
+[2025-12-28 00:26:31Z VERB VisualStudioServices] Started POST request to https://dev.azure.com/homegrownandhomemade/_apis/CustomerIntelligence/Events
+[2025-12-28 00:26:31Z VERB VisualStudioServices] Created OAuth issued token provider instance 63433108 (Bearer)
+[2025-12-28 00:26:31Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 439bdace-ae65-4a1d-bc7a-184e6ddfec86
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: a60b6f42-96dd-40d9-8591-84142f2ba00c
+X-TFS-Session: bfa5e1eb-6c1b-450f-980a-beedbadb9fc5
+X-VSS-E2EID: 2eec9bc4-3726-4235-be34-1478cbc627c3
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2FCustomerIntelligence%2FEvents&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=ca5287cd-d968-440c-b27d-0406a8785f04#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 0288F7F9633349F3A4A3A6A7B2B0F1D9 Ref B: EWR311000104037 Ref C: 2025-12-28T00:26:31Z
+Date: Sun, 28 Dec 2025 00:26:30 GMT
+
+[2025-12-28 00:26:31Z VERB VisualStudioServices] Started authentication
+[2025-12-28 00:26:31Z VERB VisualStudioServices] OAuth issued token provider instance 63433108 is acquiring a token
+[2025-12-28 00:26:31Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:26:31Z INFO RSAFileKeyManager] Loading RSA key parameters from file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:26:32Z INFO VisualStudioServices] AAD Correlation ID for this token request: Unknown
+[2025-12-28 00:26:32Z VERB VisualStudioServices] OAuth issued token provider instance 63433108 acquired new token instance 6229873
+[2025-12-28 00:26:32Z VERB VisualStudioServices] Finished authentication
+[2025-12-28 00:26:32Z VERB VisualStudioServices] OAuth issued token provider instance 63433108 validated token instance 6229873
+[2025-12-28 00:26:32Z VERB VisualStudioServices] Finished POST request to https://dev.azure.com/homegrownandhomemade/_apis/CustomerIntelligence/Events with status code 204
+[2025-12-28 00:26:32Z INFO ConfigurationManager] Agent configuration completed successfully - AgentId: 9, AgentName: 'HomegrownAndHomemade', Pool: 'HomegrownAndHomemadeLocal', ServerUrl: 'https://dev.azure.com/homegrownandhomemade/'

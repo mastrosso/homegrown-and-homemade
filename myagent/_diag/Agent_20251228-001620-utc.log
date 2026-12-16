@@ -1,0 +1,646 @@
+﻿[2025-12-28 00:16:20Z INFO HostContext] HTTP Trace Environment Variable: ''
+[2025-12-28 00:16:20Z INFO HostContext] HTTP trace not enabled - environment variable not set or false
+[2025-12-28 00:16:20Z VERB AgentProcess] Entering MainAsync
+[2025-12-28 00:16:20Z INFO AgentProcess] Agent package linux-x64.
+[2025-12-28 00:16:20Z INFO AgentProcess] Running on Linux (X64).
+[2025-12-28 00:16:20Z INFO AgentProcess] RuntimeInformation: Linux Mint 22.1.
+[2025-12-28 00:16:20Z VERB Terminal] Entering Initialize
+[2025-12-28 00:16:20Z INFO AgentProcess] Version: 4.266.2
+[2025-12-28 00:16:20Z INFO AgentProcess] Commit: 8bd04534a6d7a6a1874cd11de367aa39f25fc9b2
+[2025-12-28 00:16:20Z INFO AgentProcess] Culture: en-US
+[2025-12-28 00:16:20Z INFO AgentProcess] UI Culture: en-US
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO AgentProcess] Validating directory permissions for: '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO AgentProcess] Successfully loaded 2 environment variables from .env file
+[2025-12-28 00:16:20Z VERB PromptManager] Entering Initialize
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.Password
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.ProxyPassword
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.SslClientCert
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.Token
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.WindowsLogonPassword
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.TenantId
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.ClientId
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO HostContext] Setting up value for origin: Configure.ClientSecret
+[2025-12-28 00:16:20Z INFO HostContext] Value is empty.
+[2025-12-28 00:16:20Z INFO CommandSettings] Configure {
+  "AcceptTeeEula": false,
+  "AddDeploymentGroupTags": false,
+  "AddEnvironmentVirtualMachineResourceTags": false,
+  "AddMachineGroupTags": false,
+  "AlwaysExtractTask": false,
+  "Agent": null,
+  "CollectionName": null,
+  "DeploymentGroup": false,
+  "DeploymentGroupName": null,
+  "DeploymentGroupTags": null,
+  "DeploymentPool": false,
+  "DeploymentPoolName": null,
+  "EnableServiceSidTypeUnrestricted": false,
+  "EnvironmentVMResource": false,
+  "EnvironmentName": null,
+  "EnvironmentVMResourceTags": null,
+  "GitUseSChannel": false,
+  "DisableLogUploads": false,
+  "ReStreamLogsToFiles": false,
+  "MachineGroup": false,
+  "MachineGroupName": null,
+  "MachineGroupTags": null,
+  "MonitorSocketAddress": null,
+  "NotificationPipeName": null,
+  "NotificationSocketAddress": null,
+  "NoRestart": false,
+  "OverwriteAutoLogon": false,
+  "Pool": null,
+  "ProjectName": null,
+  "ProxyPassword": null,
+  "ProxyUserName": null,
+  "ProxyUrl": null,
+  "UseBasicAuthForProxy": false,
+  "Replace": false,
+  "RunAsAutoLogon": false,
+  "RunAsService": false,
+  "RunOnce": false,
+  "PreventServiceStart": false,
+  "SslCACert": null,
+  "SslClientCert": null,
+  "SslClientCertArchive": null,
+  "SslClientCertKey": null,
+  "SslClientCertPassword": null,
+  "SslSkipCertValidation": false,
+  "Url": null,
+  "WindowsLogonAccount": null,
+  "WindowsLogonPassword": null,
+  "Work": null,
+  "Auth": null,
+  "LaunchBrowser": false,
+  "Password": null,
+  "Token": null,
+  "Unattended": false,
+  "UserName": null,
+  "ClientId": null,
+  "TenantId": null,
+  "ClientSecret": null,
+  "Help": false,
+  "Version": false
+}
+[2025-12-28 00:16:20Z INFO AgentProcess] Command line arguments parsed successfully - ready for command execution
+[2025-12-28 00:16:20Z VERB Agent] Entering Initialize
+[2025-12-28 00:16:20Z VERB AgentProcess] Delegating command execution to Agent service
+[2025-12-28 00:16:20Z VERB Agent] Entering ExecuteCommand
+[2025-12-28 00:16:20Z VERB Agent] Initializing core services...
+[2025-12-28 00:16:20Z VERB VstsAgentWebProxy] Entering Initialize
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'Proxy': '/home/Mastrosso/homegrown-and-homemade/myagent/.proxy'
+[2025-12-28 00:16:20Z VERB VstsAgentWebProxy] Proxy address: 
+[2025-12-28 00:16:20Z INFO VstsAgentWebProxy] No proxy setting found.
+[2025-12-28 00:16:20Z VERB AgentCertificateManager] Entering Initialize
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'Certificates': '/home/Mastrosso/homegrown-and-homemade/myagent/.certificates'
+[2025-12-28 00:16:20Z INFO AgentCertificateManager] No certificate setting found.
+[2025-12-28 00:16:20Z VERB ConfigurationManager] Entering Initialize
+[2025-12-28 00:16:20Z VERB ConfigurationManager] Creating _store
+[2025-12-28 00:16:20Z VERB ConfigurationStore] Entering Initialize
+[2025-12-28 00:16:20Z INFO ConfigurationStore] currentAssemblyLocation: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] binPath: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] RootFolder: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'Agent': '/home/Mastrosso/homegrown-and-homemade/myagent/.agent'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] ConfigFilePath: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'Credentials': '/home/Mastrosso/homegrown-and-homemade/myagent/.credentials'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] CredFilePath: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'Service': '/home/Mastrosso/homegrown-and-homemade/myagent/.service'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] ServiceConfigFilePath: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'Autologon': '/home/Mastrosso/homegrown-and-homemade/myagent/.autologon'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] AutoLogonSettingsFilePath: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'Options': '/home/Mastrosso/homegrown-and-homemade/myagent/.options'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] RuntimeOptionsFilePath: {0}
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO HostContext] Well known config file 'SetupInfo': '/home/Mastrosso/homegrown-and-homemade/myagent/.setup_info'
+[2025-12-28 00:16:20Z INFO ConfigurationStore] SetupInfoFilePath: {0}
+[2025-12-28 00:16:20Z VERB ConfigurationManager] store created
+[2025-12-28 00:16:20Z VERB LocationServer] Entering Initialize
+[2025-12-28 00:16:20Z INFO Terminal] WRITE LINE: 
+  ___                      ______ _            _ _
+ / _ \                     | ___ (_)          | (_)
+/ /_\ \_____   _ _ __ ___  | |_/ /_ _ __   ___| |_ _ __   ___  ___
+|  _  |_  / | | | '__/ _ \ |  __/| | '_ \ / _ \ | | '_ \ / _ \/ __|
+| | | |/ /| |_| | | |  __/ | |   | | |_) |  __/ | | | | |  __/\__ \
+\_| |_/___|\__,_|_|  \___| \_|   |_| .__/ \___|_|_|_| |_|\___||___/
+                                   | |
+        agent v4.266.2             |_|          (commit 8bd0453)
+
+[2025-12-28 00:16:20Z INFO ConfigurationManager] Agent configuration initiated - OS: Linux, Architecture: X64, AgentVersion: 4.266.2
+[2025-12-28 00:16:20Z INFO ConfigurationStore] IsConfigured()
+[2025-12-28 00:16:20Z INFO ConfigurationStore] IsConfigured: False
+[2025-12-28 00:16:20Z INFO ConfigurationManager] Is configured: False
+[2025-12-28 00:16:20Z INFO CommandSettings] Flag 'usebasicauthforproxy': 'False'
+[2025-12-28 00:16:20Z INFO CommandSettings] Flag 'sslskipcertvalidation': 'False'
+[2025-12-28 00:16:20Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:16:20Z INFO Terminal] WRITE LINE: >> End User License Agreements:
+[2025-12-28 00:16:20Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:16:20Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:16:20Z INFO Terminal] WRITE LINE: Building sources from a TFVC repository requires accepting the Team Explorer Everywhere End User License Agreement. This step is not required for building sources from Git repositories.
+
+A copy of the Team Explorer Everywhere license agreement can be found at:
+  /home/Mastrosso/homegrown-and-homemade/myagent/license.html
+[2025-12-28 00:16:20Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:16:20Z INFO CommandSettings] Flag 'acceptteeeula': 'False'
+[2025-12-28 00:16:20Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:16:20Z INFO PromptManager] ReadValue
+[2025-12-28 00:16:20Z INFO Terminal] WRITE: Enter (Y/N) Accept the Team Explorer Everywhere license agreement now? (press enter for N) > 
+[2025-12-28 00:16:20Z INFO Terminal] READ LINE
+[2025-12-28 00:16:25Z INFO Terminal] Read value: 'Y'
+[2025-12-28 00:16:25Z INFO CommandSettings] Flag 'deploymentgroup': 'False'
+[2025-12-28 00:16:25Z INFO CommandSettings] Flag 'deploymentpool': 'False'
+[2025-12-28 00:16:25Z INFO CommandSettings] Flag 'environment': 'False'
+[2025-12-28 00:16:25Z INFO CommandSettings] Flag 'deploymentgroup': 'False'
+[2025-12-28 00:16:25Z INFO CommandSettings] Flag 'environment': 'False'
+[2025-12-28 00:16:25Z INFO ConfigurationManager] Agent type determined from command - Type: 'BuildReleasesAgentConfiguration', IsDeploymentGroup: False, IsEnvironmentVM: False
+[2025-12-28 00:16:25Z VERB ExtensionManager] Entering Initialize
+[2025-12-28 00:16:25Z INFO ExtensionManager] Getting extensions for interface: '{0}'
+[2025-12-28 00:16:25Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider, Agent.Listener
+[2025-12-28 00:16:25Z VERB BuildReleasesAgentConfigProvider] Entering Initialize
+[2025-12-28 00:16:25Z VERB AgentServer] Entering Initialize
+[2025-12-28 00:16:25Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.DeploymentGroupAgentConfigProvider, Agent.Listener
+[2025-12-28 00:16:25Z VERB DeploymentGroupAgentConfigProvider] Entering Initialize
+[2025-12-28 00:16:25Z VERB DeploymentGroupServer] Entering Initialize
+[2025-12-28 00:16:25Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.SharedDeploymentAgentConfigProvider, Agent.Listener
+[2025-12-28 00:16:25Z VERB SharedDeploymentAgentConfigProvider] Entering Initialize
+[2025-12-28 00:16:25Z INFO ExtensionManager] Creating instance: Microsoft.VisualStudio.Services.Agent.Listener.Configuration.EnvironmentVMResourceConfigProvider, Agent.Listener
+[2025-12-28 00:16:25Z VERB EnvironmentVMResourceConfigProvider] Entering Initialize
+[2025-12-28 00:16:25Z VERB EnvironmentsServer] Entering Initialize
+[2025-12-28 00:16:25Z INFO ConfigurationManager] Configuration provider resolved - Provider: 'BuildReleasesAgentConfigProvider' for agent type: 'BuildReleasesAgentConfiguration'
+[2025-12-28 00:16:25Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:16:25Z INFO Terminal] WRITE LINE: >> Connect:
+[2025-12-28 00:16:25Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:16:25Z INFO CommandSettings] Arg 'url': ''
+[2025-12-28 00:16:25Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:16:25Z INFO PromptManager] ReadValue
+[2025-12-28 00:16:25Z INFO Terminal] WRITE: Enter server URL > 
+[2025-12-28 00:16:25Z INFO Terminal] READ LINE
+[2025-12-28 00:18:02Z INFO Terminal] Read value: 'https://dev.azure.com/homegrownandhomemade'
+[2025-12-28 00:18:02Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:18:02Z INFO ConfigurationManager] Server URL configured - URL: 'https://dev.azure.com/homegrownandhomemade', IsUnattended: False
+[2025-12-28 00:18:02Z INFO ConfigurationManager] GetCredentialProvider
+[2025-12-28 00:18:02Z VERB CredentialManager] Entering Initialize
+[2025-12-28 00:18:02Z INFO CommandSettings] Arg 'auth': ''
+[2025-12-28 00:18:02Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:18:02Z INFO PromptManager] ReadValue
+[2025-12-28 00:18:02Z INFO Terminal] WRITE: Enter authentication type (press enter for PAT) > 
+[2025-12-28 00:18:02Z INFO Terminal] READ LINE
+[2025-12-28 00:18:05Z INFO Terminal] Read value: 'PAT'
+[2025-12-28 00:18:05Z INFO ConfigurationManager] Creating credential for auth: PAT
+[2025-12-28 00:18:05Z INFO CredentialManager] GetCredentialProvider
+[2025-12-28 00:18:05Z INFO CredentialManager] Creating type PAT
+[2025-12-28 00:18:05Z INFO CredentialManager] Creating credential type: PAT
+[2025-12-28 00:18:05Z VERB CredentialManager] Created credential type
+[2025-12-28 00:18:05Z INFO PersonalAccessToken] EnsureCredential
+[2025-12-28 00:18:05Z INFO CommandSettings] Arg 'token': ''
+[2025-12-28 00:18:05Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:18:05Z INFO PromptManager] ReadValue
+[2025-12-28 00:18:05Z INFO Terminal] WRITE: Enter personal access token > 
+[2025-12-28 00:18:05Z INFO Terminal] READ SECRET
+[2025-12-28 00:18:25Z INFO HostContext] Setting up value for origin: Terminal.ReadSecret
+[2025-12-28 00:18:25Z INFO Terminal] Read value: '***'
+[2025-12-28 00:18:25Z INFO ConfigurationManager] cred retrieved
+[2025-12-28 00:18:25Z INFO CommandSettings] Flag 'sslskipcertvalidation': 'False'
+[2025-12-28 00:18:25Z INFO PersonalAccessToken] GetVssCredentials
+[2025-12-28 00:18:25Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2025-12-28 00:18:25Z INFO PersonalAccessToken] cred created
+[2025-12-28 00:18:25Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:18:25Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:18:25Z VERB VisualStudioServices] Created Basic issued token provider instance 32057793 (Basic)
+[2025-12-28 00:18:25Z VERB VisualStudioServices] Basic issued token provider instance 32057793 validated token instance 3814644
+[2025-12-28 00:18:25Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:18:26Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:18:26Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:18:26Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:18:26Z INFO ConfigurationManager] Server type detection completed - IsHostedServer: True
+[2025-12-28 00:18:26Z INFO PersonalAccessToken] GetVssCredentials
+[2025-12-28 00:18:26Z INFO PersonalAccessToken] token retrieved: 84 chars
+[2025-12-28 00:18:26Z INFO PersonalAccessToken] cred created
+[2025-12-28 00:18:26Z INFO Terminal] WRITE LINE: Connecting to server ...
+[2025-12-28 00:18:26Z INFO AgentServer] Establish connection with 100 seconds timeout.
+[2025-12-28 00:18:26Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Created Basic issued token provider instance 17562866 (Basic)
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Basic issued token provider instance 17562866 validated token instance 36418476
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:18:26Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:18:26Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-12-28 00:18:26Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:18:26Z INFO AgentServer] Establish connection with 60 seconds timeout.
+[2025-12-28 00:18:26Z INFO VisualStudioServices] Starting operation Location.GetConnectionData
+[2025-12-28 00:18:26Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData
+[2025-12-28 00:18:27Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:18:27Z VERB VisualStudioServices] Finished GET request to https://dev.azure.com/homegrownandhomemade/_apis/connectionData with status code 200
+[2025-12-28 00:18:27Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:18:27Z INFO VisualStudioServices] Finished operation Location.GetConnectionData
+[2025-12-28 00:18:27Z INFO ConfigurationManager] Test Connection complete.
+[2025-12-28 00:18:27Z VERB RSAFileKeyManager] Entering Initialize
+[2025-12-28 00:18:27Z INFO HostContext] Well known directory 'Bin': '/home/Mastrosso/homegrown-and-homemade/myagent/bin'
+[2025-12-28 00:18:27Z INFO HostContext] Well known directory 'Root': '/home/Mastrosso/homegrown-and-homemade/myagent'
+[2025-12-28 00:18:27Z INFO HostContext] Well known config file 'RSACredentials': '/home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams'
+[2025-12-28 00:18:27Z INFO RSAFileKeyManager] Found existing RSA key parameters file /home/Mastrosso/homegrown-and-homemade/myagent/.credentials_rsaparams
+[2025-12-28 00:18:27Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:18:27Z INFO Terminal] WRITE LINE: >> Register Agent:
+[2025-12-28 00:18:27Z INFO Terminal] WRITE LINE: 
+[2025-12-28 00:18:27Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:18:27Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:18:27Z INFO PromptManager] ReadValue
+[2025-12-28 00:18:27Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:18:27Z INFO Terminal] READ LINE
+[2025-12-28 00:18:56Z INFO Terminal] Read value: 'HomegrownAndHomemadeLocal'
+[2025-12-28 00:18:56Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:18:57Z WARN VisualStudioServices] Authentication failed with status code 401.
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/"
+X-TFS-ProcessId: 439bdace-ae65-4a1d-bc7a-184e6ddfec86
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: a60bad22-96dd-40d9-8591-84142f2ba00c
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: f1131d0b-1566-4227-b00a-7354c30796aa
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 57848A6E00F0445C81F1B5A483651FFA Ref B: EWR311000105045 Ref C: 2025-12-28T00:18:56Z
+Date: Sun, 28 Dec 2025 00:18:56 GMT
+
+[2025-12-28 00:18:57Z VERB VisualStudioServices] Basic issued token provider instance 17562866 invalidated token instance 36418476
+[2025-12-28 00:18:57Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:18:57Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:18:57Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:18:57Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:18:57Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:18:57Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:18:57Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:18:57Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:18:57Z INFO PromptManager] ReadValue
+[2025-12-28 00:18:57Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:18:57Z INFO Terminal] READ LINE
+[2025-12-28 00:19:03Z INFO Terminal] Read value: 'default'
+[2025-12-28 00:19:03Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:19:04Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 439bdace-ae65-4a1d-bc7a-184e6ddfec86
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: a60bac69-96dd-40d9-8591-84142f2ba00c
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: e312d518-949b-4521-b1f0-73afe779a799
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2Fdistributedtask%2Fpools%3FpoolName%3Ddefault%26poolType%3DAutomation&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=447533c1-d609-4f9e-973b-590669ba6eb6#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: C2E8B2E354484C95864A8B1D743ADA21 Ref B: EWR311000105045 Ref C: 2025-12-28T00:19:03Z
+Date: Sun, 28 Dec 2025 00:19:03 GMT
+
+[2025-12-28 00:19:04Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:19:04Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:19:04Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:19:04Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:19:04Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:19:04Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:19:04Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:19:04Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:19:04Z INFO PromptManager] ReadValue
+[2025-12-28 00:19:04Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:19:04Z INFO Terminal] READ LINE
+[2025-12-28 00:19:09Z INFO Terminal] Read value: ''
+[2025-12-28 00:19:09Z INFO PromptManager] Falling back to the default: 'default'
+[2025-12-28 00:19:09Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:19:09Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 439bdace-ae65-4a1d-bc7a-184e6ddfec86
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: a60baff6-96dd-40d9-8591-84142f2ba00c
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: 7a11d404-24eb-4acc-a352-f2b498a8664d
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2Fdistributedtask%2Fpools%3FpoolName%3Ddefault%26poolType%3DAutomation&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=a94e999a-d45e-43c3-92ab-8f2a36274d65#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: C78B567031F646A48A823BC3286501C5 Ref B: EWR311000105045 Ref C: 2025-12-28T00:19:09Z
+Date: Sun, 28 Dec 2025 00:19:08 GMT
+
+[2025-12-28 00:19:09Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:19:09Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:19:09Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:19:09Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:19:09Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:19:09Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:19:09Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:19:09Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:19:09Z INFO PromptManager] ReadValue
+[2025-12-28 00:19:09Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:19:09Z INFO Terminal] READ LINE
+[2025-12-28 00:23:38Z INFO Terminal] Read value: ''
+[2025-12-28 00:23:38Z INFO PromptManager] Falling back to the default: 'default'
+[2025-12-28 00:23:38Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:23:38Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: a60b1966-bcfa-4163-b4d7-f16d5cd75804
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 231178c4-8b14-40c9-979c-2801a569957f
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: 77d2abb5-78db-452d-aa09-f309592b2ce9
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2Fdistributedtask%2Fpools%3FpoolName%3Ddefault%26poolType%3DAutomation&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=ee18d691-3402-434b-8c08-8df3423deab5#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 202E2FE148BD420BAB591084601777D0 Ref B: EWR311000105045 Ref C: 2025-12-28T00:23:38Z
+Date: Sun, 28 Dec 2025 00:23:38 GMT
+
+[2025-12-28 00:23:38Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:23:38Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:23:38Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:38Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:23:38Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:23:38Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:23:38Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:23:38Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:38Z INFO PromptManager] ReadValue
+[2025-12-28 00:23:38Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:23:38Z INFO Terminal] READ LINE
+[2025-12-28 00:23:44Z INFO Terminal] Read value: 'HomegrownAndHomemadeLocal'
+[2025-12-28 00:23:44Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:23:44Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 439bdace-ae65-4a1d-bc7a-184e6ddfec86
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: a60b70b5-96dd-40d9-8591-84142f2ba00c
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: 17c0e3dd-86a3-41e8-8ff9-9f50af35fb1a
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2Fdistributedtask%2Fpools%3FpoolName%3DHomegrownAndHomemadeLocal%26poolType%3DAutomation&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=4846c600-46ba-48b2-b7c5-16760ed2c7a9#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: F5EDB1DE385D4CAB8C844030B24361C5 Ref B: EWR311000105045 Ref C: 2025-12-28T00:23:44Z
+Date: Sun, 28 Dec 2025 00:23:44 GMT
+
+[2025-12-28 00:23:44Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:23:44Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:23:44Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:44Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:23:44Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:23:44Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:23:44Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:23:44Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:44Z INFO PromptManager] ReadValue
+[2025-12-28 00:23:44Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:23:44Z INFO Terminal] READ LINE
+[2025-12-28 00:23:52Z INFO Terminal] Read value: 'HomegronAndHomemadeLocal'
+[2025-12-28 00:23:52Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:23:52Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: a60b1966-bcfa-4163-b4d7-f16d5cd75804
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 2311475f-8b14-40c9-979c-2801a569957f
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: 67085e17-7a53-47cb-b29f-7b0504007899
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2Fdistributedtask%2Fpools%3FpoolName%3DHomegronAndHomemadeLocal%26poolType%3DAutomation&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=d5b44757-f913-4691-b731-4c80a1d291aa#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: 2D2742E1ECB944B6A149D81600997D20 Ref B: EWR311000105045 Ref C: 2025-12-28T00:23:52Z
+Date: Sun, 28 Dec 2025 00:23:51 GMT
+
+[2025-12-28 00:23:52Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:23:52Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:23:52Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:52Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:23:52Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:23:52Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:23:52Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:23:52Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:52Z INFO PromptManager] ReadValue
+[2025-12-28 00:23:52Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:23:52Z INFO Terminal] READ LINE
+[2025-12-28 00:23:56Z INFO Terminal] Read value: ''
+[2025-12-28 00:23:56Z INFO PromptManager] Falling back to the default: 'default'
+[2025-12-28 00:23:56Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:23:57Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: a60b1966-bcfa-4163-b4d7-f16d5cd75804
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: 2311463b-8b14-40c9-979c-2801a569957f
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: edb01031-8d8e-4c83-9f0a-487b391e591a
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2Fdistributedtask%2Fpools%3FpoolName%3Ddefault%26poolType%3DAutomation&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=27a3196e-bc8a-46fc-b094-e8b1edf001d2#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: B6AA8A23464F406A9EC4EE6AECA6F6DE Ref B: EWR311000105045 Ref C: 2025-12-28T00:23:56Z
+Date: Sun, 28 Dec 2025 00:23:56 GMT
+
+[2025-12-28 00:23:57Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:23:57Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:23:57Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:57Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:23:57Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:23:57Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:23:57Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:23:57Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:23:57Z INFO PromptManager] ReadValue
+[2025-12-28 00:23:57Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:23:57Z INFO Terminal] READ LINE
+[2025-12-28 00:24:01Z INFO Terminal] Read value: ''
+[2025-12-28 00:24:01Z INFO PromptManager] Falling back to the default: 'default'
+[2025-12-28 00:24:01Z VERB VisualStudioServices] Started GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools
+[2025-12-28 00:24:01Z WARN VisualStudioServices] Authentication failed with status code 401.
+Cache-Control: no-cache
+Pragma: no-cache
+P3P: CP="CAO DSP COR ADMa DEV CONo TELo CUR PSA PSD TAI IVDo OUR SAMi BUS DEM NAV STA UNI COM INT PHY ONL FIN PUR LOC CNT"
+WWW-Authenticate: Basic realm="https://tfsprodcus14.visualstudio.com/", Bearer, TFS-Federated
+X-TFS-ProcessId: 439bdace-ae65-4a1d-bc7a-184e6ddfec86
+Strict-Transport-Security: max-age=31536000; includeSubDomains
+ActivityId: a60b7277-96dd-40d9-8591-84142f2ba00c
+X-TFS-Session: 2e4fba0e-9693-4a5e-821f-6b6d75377b81
+X-VSS-E2EID: c109c020-f24c-4170-9df8-0ce5cba56684
+X-VSS-SenderDeploymentId: ca11c61d-db00-ce0f-b238-03d4e1dc5348
+X-Frame-Options: SAMEORIGIN
+X-TFS-FedAuthRealm: https://tfsprodcus14.visualstudio.com/
+X-TFS-FedAuthIssuer: https://dev.azure.com/homegrownandhomemade/
+X-VSS-AuthorizationEndpoint: https://vssps.dev.azure.com/homegrownandhomemade/
+X-VSS-ResourceTenant: 00000000-0000-0000-0000-000000000000
+X-VSS-S2STargetService: 00000002-0000-8888-8000-000000000000/visualstudio.com
+X-TFS-FedAuthRedirect: https://spsprodcus7.vssps.visualstudio.com/_signin?realm=dev.azure.com&reply_to=https%3A%2F%2Fdev.azure.com%2Fhomegrownandhomemade%2F_apis%2Fdistributedtask%2Fpools%3FpoolName%3Ddefault%26poolType%3DAutomation&redirect=1&hid=e4444a26-60e2-4af7-b00b-75ba084d1aa3&context=eyJodCI6MiwiaGlkIjoiYjM2MDExMmYtNWNhMy00N2U0LThkZmYtZGE2MTg1OWM0NTk3IiwicXMiOnt9LCJyciI6IiIsInZoIjoiIiwiY3YiOiIiLCJjcyI6IiJ90&lltid=ef7cded0-34c5-44ba-a1e5-259028b0b94c#ctx=eyJTaWduSW5Db29raWVEb21haW5zIjpbImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSIsImh0dHBzOi8vbG9naW4ubWljcm9zb2Z0b25saW5lLmNvbSJdfQ2
+Request-Context: appId=cid-v1:1de1ccd1-cca0-4961-a8b3-f17bc35687b9
+Access-Control-Expose-Headers: Request-Context
+X-Content-Type-Options: nosniff
+X-Cache: CONFIG_NOCACHE
+X-MSEdge-Ref: Ref A: BECDA56079414BEC972126ABFD8F7207 Ref B: EWR311000105045 Ref C: 2025-12-28T00:24:01Z
+Date: Sun, 28 Dec 2025 00:24:01 GMT
+
+[2025-12-28 00:24:01Z WARN VisualStudioServices] Basic issued token provider instance 17562866 requires an interactive prompt which is not allowed by the current settings
+[2025-12-28 00:24:01Z ERR  VisualStudioServices] GET request to https://dev.azure.com/homegrownandhomemade/_apis/distributedtask/pools is not authorized. Details: VS30063: You are not authorized to access https://dev.azure.com.
+[2025-12-28 00:24:01Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:24:01Z ERR  Terminal] WRITE ERROR (exception):
+[2025-12-28 00:24:01Z ERR  Terminal] Microsoft.VisualStudio.Services.Common.VssUnauthorizedException: VS30063: You are not authorized to access https://dev.azure.com.
+   at Microsoft.VisualStudio.Services.Common.VssHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpRequestMessage message, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.WebApi.VssHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Guid locationId, Object routeValues, ApiResourceVersion version, HttpContent content, IEnumerable`1 queryParameters, Object userState, CancellationToken cancellationToken)
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.BuildReleasesAgentConfigProvider.GetPoolIdAndName(AgentSettings agentSettings, CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationProvider.cs:line 83
+   at Microsoft.VisualStudio.Services.Agent.Listener.Configuration.ConfigurationManager.ConfigureAsync(CommandSettings command) in /mnt/vss/_work/1/s/src/Agent.Listener/Configuration/ConfigurationManager.cs:line 232
+[2025-12-28 00:24:01Z ERR  Terminal] WRITE ERROR: Failed to find pool name. Try again or ctrl-c to quit
+[2025-12-28 00:24:01Z INFO CommandSettings] Arg 'pool': ''
+[2025-12-28 00:24:01Z INFO CommandSettings] Flag 'unattended': 'False'
+[2025-12-28 00:24:01Z INFO PromptManager] ReadValue
+[2025-12-28 00:24:01Z INFO Terminal] WRITE: Enter agent pool (press enter for default) > 
+[2025-12-28 00:24:01Z INFO Terminal] READ LINE
+[2025-12-28 00:24:06Z INFO Terminal] WRITE LINE: Exiting...

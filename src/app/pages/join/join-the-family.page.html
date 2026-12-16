@@ -1,0 +1,305 @@
+<section
+  class="mx-auto max-w-6xl px-4
+         flex flex-col gap-8 overflow-x-hidden
+         items-center md:items-start bg-[#0b0b0b] pt-6 pb-10">
+
+  <!-- Header / Title -->
+  <div class="w-full">
+    <div class="flex flex-col gap-3">
+
+      <div class="flex items-center gap-3 mb-10 mt-4">
+        <a
+          routerLink="/"
+          class="rounded-xl bg-purple-950 px-4 py-2 font-semibold
+                 text-yellow-400 border-2 border-yellow-500/90
+                 hover:bg-[#55ff00] hover:text-black transition"
+        >
+          ← Back Home
+        </a>
+      </div>
+
+      <h1
+        class="text-[#55ff00] font-['Impact',monospace]
+               tracking-widest text-2xl md:text-3xl
+               drop-shadow-[0_0_10px_rgba(157,255,0,0.65)] text-center">
+        {{ pageTitle }}
+      </h1>
+
+      <p
+  class="mb-1 mt-6 md:mt-12 ml-0 md:ml-20 font-['Courier_New',monospace] text-[#55ff00]
+         text-lg drop-shadow-[0_0_6px_rgba(157,255,0,0.8)]
+         drop-shadow-[0_0_12px_rgba(157,255,0,0.5)]
+         text-center md:text-left">
+  Homegrown &amp; Homemade <br />is not a business. <br />
+  Homegrown &amp; Homemade <br />is an honorable society based on:
+</p>
+
+<ul
+  class="font-['Courier_New',monospace] text-[#55ff00]
+         text-lg ml-0 md:ml-20 mb-4
+         pl-6 md:pl-0
+         drop-shadow-[0_0_6px_rgba(157,255,0,0.8)]
+         drop-shadow-[0_0_12px_rgba(157,255,0,0.5)]">
+  <li>• living in harmony with nature</li>
+  <li>• living in harmony with each other</li>
+  <li>• living in harmony with our self</li>
+</ul>
+
+    </div>
+  </div>
+
+<!-- ================= PC LAYOUT ================= -->
+@if (app.isBrowser) {
+  <!-- ROW 2: TWO COLUMNS -->
+<div class="grid w-full gap-9 md:grid-cols-2 items-start">
+
+  <!-- LEFT COLUMN -->
+  <div class="flex flex-col gap-6">
+
+    <!-- THREE PILLARS -->
+    <div class="relative w-full p-4">
+      <div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl
+                  border border-[#2a003d]
+                  bg-[#0b0b0b] p-5 shadow-lg">
+
+        <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+          The Three Pillars of Homegrown &amp; Homemade
+        </h2>
+
+        <div class="mt-5 grid gap-4">
+          @for (pillar of pillars; track trackByIndex($index)) {
+            <div class="rounded-2xl border border-yellow-400/25 bg-black/30 p-4">
+              <div class="flex items-center gap-3">
+                <div class="text-2xl">{{ pillar.icon }}</div>
+                <h3 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-xl">
+                  {{ pillar.title }}
+                </h3>
+              </div>
+
+              <ul class="mt-3 flex flex-col gap-2">
+                @for (line of pillar.lines; track trackByIndex($index)) {
+                  <li class="font-['Courier_New',monospace] text-[#55ff00]">
+                    • {{ line }}
+                  </li>
+                }
+              </ul>
+            </div>
+          }
+        </div>
+
+        <p class="mt-5 font-['Courier_New',monospace] text-[#55ff00] leading-relaxed">
+          This way of life continues to evolve — just as we do.
+        </p>
+
+      </div>
+    </div>
+
+    <!-- GOD'S LOVE BLOCK -->
+    <div class="relative w-full p-4 mt-7">
+      <div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl
+                  border border-[#2a003d]
+                  bg-[#0b0b0b] p-5 shadow-lg">
+
+        <h2 class="flex items-center gap-2 text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+          <span>✝️</span>
+          God’s Love and Ours
+        </h2>
+
+        <div class="mt-4 flex flex-col gap-3">
+          @for (line of bible; track trackByIndex($index)) {
+            <p class="font-['Courier_New',monospace] text-[#55ff00] leading-relaxed">
+              {{ line }}
+            </p>
+          }
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div class="relative w-full p-4">
+    <div
+      class="absolute -inset-1 rounded-2xl
+             bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+             blur-lg"
+      aria-hidden="true">
+    </div>
+
+    <div class="relative overflow-hidden rounded-2xl
+                border border-[#2a003d]
+                bg-[#0b0b0b] p-5 shadow-lg">
+
+      <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+        From Self-Sufficiency to Community Sufficiency
+      </h2>
+
+      <div class="mt-4 flex flex-col gap-3">
+        @for (p of communitySufficiency; track trackByIndex($index)) {
+          <p class="font-['Courier_New',monospace] text-[#55ff00] leading-relaxed">
+            {{ p }}
+          </p>
+        }
+      </div>
+
+    </div>
+  </div>
+
+</div>
+}
+
+
+  <!-- ================= MOBILE LAYOUT ================= -->
+  @if (app.isMobile) {
+  <div class="flex w-full flex-col gap-6">
+
+    <!-- JOIN / INTRO -->
+    <div class="relative w-full mb-1">
+      <div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl
+                  border border-[#2a003d]
+                  bg-[#0b0b0b] p-5 shadow-lg">
+
+        <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+          🌿 Join Us
+        </h2>
+
+        <div class="mt-4 flex flex-col gap-3">
+          @for (p of intro; track trackByIndex($index)) {
+            <p class="font-['Courier_New',monospace] text-[#55ff00] leading-relaxed">
+              {{ p }}
+            </p>
+          }
+        </div>
+
+      </div>
+    </div>
+
+    <!-- PILLARS -->
+    <div class="relative w-full mb-1">
+      <div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl
+                  border border-[#2a003d]
+                  bg-[#0b0b0b] p-5 shadow-lg">
+
+        <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+          The Three Pillars of Homegrown &amp; Homemade
+        </h2>
+
+        <div class="mt-5 grid gap-4">
+          @for (pillar of pillars; track trackByIndex($index)) {
+            <div class="rounded-2xl border border-yellow-400/25 bg-black/30 p-4">
+              <div class="flex items-center gap-3">
+                <div class="text-2xl">{{ pillar.icon }}</div>
+                <h3 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-xl">
+                  {{ pillar.title }}
+                </h3>
+              </div>
+
+              <ul class="mt-3 flex flex-col gap-2">
+                @for (line of pillar.lines; track trackByIndex($index)) {
+                  <li class="font-['Courier_New',monospace] text-[#55ff00]">
+                    • {{ line }}
+                  </li>
+                }
+              </ul>
+            </div>
+          }
+        </div>
+
+        <p class="mt-5 font-['Courier_New',monospace] text-[#55ff00] leading-relaxed">
+          This way of life continues to evolve — just as we do.
+        </p>
+
+      </div>
+    </div>
+
+    <!-- COMMUNITY SUFFICIENCY -->
+    <div class="relative w-full mb-1">
+      <div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl
+                  border border-[#2a003d]
+                  bg-[#0b0b0b] p-5 shadow-lg">
+
+        <h2 class="text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+          From Self-Sufficiency to Community Sufficiency
+        </h2>
+
+        <div class="mt-4 flex flex-col gap-3">
+          @for (p of communitySufficiency; track trackByIndex($index)) {
+            <p class="font-['Courier_New',monospace] text-[#55ff00] leading-relaxed">
+              {{ p }}
+            </p>
+          }
+        </div>
+
+      </div>
+    </div>
+
+        <!-- GOD'S LOVE BLOCK -->
+    <div class="relative w-full mb-1">
+      <div
+        class="absolute -inset-1 rounded-2xl
+               bg-gradient-to-br from-purple-500/60 via-purple-500/60 to-purple-500/60
+               blur-lg"
+        aria-hidden="true">
+      </div>
+
+      <div class="relative overflow-hidden rounded-2xl
+                  border border-[#2a003d]
+                  bg-[#0b0b0b] p-5 shadow-lg">
+
+        <h2 class="flex items-center gap-2 text-yellow-400 font-['Impact',monospace] tracking-widest text-2xl">
+          <span>✝️</span>
+          God’s Love and Ours
+        </h2>
+
+        <div class="mt-4 flex flex-col gap-3">
+          @for (line of bible; track trackByIndex($index)) {
+            <p class="font-['Courier_New',monospace] text-[#55ff00] leading-relaxed">
+              {{ line }}
+            </p>
+          }
+        </div>
+
+      </div>
+    </div>
+
+
+  </div>
+}
+
+</section>

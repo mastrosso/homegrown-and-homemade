@@ -1,13 +1,30 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <title>Homegrown And Homemade</title>
-  <base href="/">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
-</head>
-<body>
-  <app-root></app-root>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <title>Homegrown And Homemade</title>
+
+    <!-- IMPORTANT: base href for Azure -->
+    <base href="/" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <link rel="icon" type="image/x-icon" href="assets/icons/favicon.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/icons/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="assets/icons/favicon-16x16.png">
+<link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+<link rel="manifest" href="assets/icons/site.webmanifest">
+    <link
+  href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap"
+  rel="stylesheet"
+/>
+    <!--
+      DO NOT manually include styles.css.
+      Angular will inject hashed CSS files automatically at build time.
+    -->
+  </head>
+
+  <body class="bg-[#0b0b0b] text-[#00ff66]">
+    <app-root></app-root>
+  </body>
 </html>

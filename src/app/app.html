@@ -1,64 +1,144 @@
-<div class="min-h-dvh bg-gradient-to-b from-emerald-50 via-white to-amber-50">
+<div class="flex min-h-[100dvh] flex-col bg-[#0b0b0b] text-emerald-400">
+
   <!-- Top bar -->
-  <header class="sticky top-0 z-10 border-b border-white/70 bg-white/70 backdrop-blur">
-    <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
+  <header
+    class="sticky top-0 z-10 border-b border-yellow-400/40
+           bg-[#0b0b0b] shadow-[0_0_20px_rgba(0,255,65,0.2)]"
+  >
+@if (isMobile) {  
+    <div
+  class="mx-auto flex flex-col sm:flex-row
+         max-w-6xl items-center gap-4 px-4 py-3 bg-[#0b0b0b]">
       <a
-        routerLink="/"
-        class="flex items-center gap-3 rounded-2xl px-2 py-1 hover:bg-white/70"
-        aria-label="Homegrown and Homemade home"
-      >
-        <img
-          ngOptimizedImage
-          src="/images/avatar.jpeg"
-          alt="Homegrown and Homemade logo"
-          width="240"
-          height="160"
-          class="h-11 w-auto rounded-xl object-cover shadow-sm"
-          priority
-        />
-        <div class="hidden sm:block">
-          <p class="text-sm font-bold tracking-tight text-slate-900">Homegrown &amp; Homemade</p>
-          <p class="text-xs text-slate-600">LEARN • CREATE • INSPIRE</p>
-        </div>
+  routerLink="/"
+  class="flex items-center gap-3 rounded-2xl px-2 py-1
+         justify-center sm:justify-start w-full sm:w-auto"
+  aria-label="Homegrown and Homemade home"
+>
+
+
+        <div
+  class="flex items-center gap-3 px-3 py-2
+         rounded-full border border-[#00ff00]
+         shadow-[0_0_15px_rgba(182,255,0,0.7)]
+         shadow-[0_0_30px_rgba(182,255,0,0.4)]
+         bg-black/50 hover:bg-green-400/10 transition">
+
+  <span class="text-lg">🌱</span>
+
+  <span
+    class="text-[#55ff00]
+           font-['Impact',monospace]
+           tracking-widest text-lg">
+    Homegrown &amp; Homemade
+  </span>
+
+  <span class="text-lg">🍳</span>
+
+
+</div>
+
       </a>
 
+    
+      <nav class="flex w-full justify-center gap-4 pb-2">
+    @for (link of navLinks; track link.path) {
+      <a
+        [routerLink]="link.path"
+        routerLinkActive="bg-purple-950 text-yellow-400"
+        [routerLinkActiveOptions]="{ exact: link.path === '/' }"
+        class="rounded-full px-3 py-2
+               text-base font-['Courier_New',monospace]
+               text-[#55ff00] hover:bg-purple-950 transition"
+      >
+        {{ link.label }}
+      </a>
+    }
+  </nav>
+       
+    </div>
+    }
+
+  @if (!isMobile) {  
+    <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 bg-[#0b0b0b]">
+      <a
+  routerLink="/"
+  class="flex items-center gap-3 rounded-2xl px-2 py-1
+         justify-center sm:justify-start w-full sm:w-auto"
+  aria-label="Homegrown and Homemade home"
+>
+
+
+        <div
+  class="flex items-center gap-3 px-3 py-2
+         rounded-full border border-[#00ff00]
+         shadow-[0_0_15px_rgba(182,255,0,0.7)]
+         shadow-[0_0_30px_rgba(182,255,0,0.4)]
+         bg-black/50 hover:bg-green-400/10 transition">
+
+  <span class="text-lg">🌱</span>
+
+  <span
+    class="text-[#55ff00]
+           font-['Impact',monospace]
+           tracking-widest text-lg">
+    Homegrown &amp; Homemade
+  </span>
+
+  <span class="text-lg">🍳</span>
+
+
+</div>
+
+      </a>
+
+    
       <nav class="ml-auto flex items-center gap-2">
         @for (link of navLinks; track link.path) {
           <a
             [routerLink]="link.path"
-            routerLinkActive="bg-emerald-100 text-emerald-900"
+            routerLinkActive="bg-purple-950 text-yellow-400"
             [routerLinkActiveOptions]="{ exact: link.path === '/' }"
-            class="rounded-full px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100/70"
+            class="rounded-full px-4 py-2 text-lg font-['Courier_New',monospace]
+                   text-[#55ff00] hover:bg-purple-950 transition"
           >
             {{ link.label }}
           </a>
         }
 
         <div class="ml-1 hidden items-center gap-3 sm:flex">
-          <span class="h-6 w-px bg-slate-200" aria-hidden="true"></span>
+          <span class="h-6 w-px bg-yellow-400/40" aria-hidden="true"></span>
           <img
             ngOptimizedImage
             src="/images/avatar.jpeg"
-            alt="Channel avatar"
-            width="88"
-            height="88"
-            class="h-11 w-11 rounded-full border-2 border-white object-cover shadow"
+            alt="Homegrown and Homemade logo"
+          width="240"
+          height="160"
+          class="mr-7 h-11 w-auto rounded-xl object-cover
+                 border-2 border-yellow-400 shadow-[0_0_12px_rgba(255,234,0,0.6)]"
+          priority
           />
         </div>
       </nav>
+       
     </div>
+    }
   </header>
 
   <!-- Main content -->
-  <main>
+  <main class="flex-1 bg-[#0b0b0b]">
     <router-outlet />
   </main>
 
   <!-- Footer -->
-  <footer class="border-t border-white/70 bg-white/60">
-    <div class="mx-auto max-w-6xl px-4 py-8">
-      <p class="text-sm text-slate-600">
-        © {{ year }} Homegrown &amp; Homemade — made with 🌱 + 🍳 + Angular.
+  <footer
+    class="border-t border-yellow-400/40
+           bg-[#0b0b0b] shadow-[0_-6px_20px_rgba(0,255,65,0.15)] mt-auto"
+  >
+    <div class="mx-auto max-w-6xl px-4 py-4 bg-[#0b0b0b] ">
+      <p class="text-sm !text-[#55ff00] !drop-shadow-[0_0_2px_rgba(157,255,0,0.8)]
+         !drop-shadow-[0_0_4x_rgba(157,255,0,0.5)]">
+        © {{ year }} Homegrown &amp; Homemade — made with 🌱 + 🍳 + ❤️ 
       </p>
     </div>
   </footer>
